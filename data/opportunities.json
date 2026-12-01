@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-26T11:45:59+00:00",
+ "updated_at": "2026-12-01T20:14:25+00:00",
  "items": [
   {
    "id": "31f1d497e98a1cbe",
@@ -1121,60 +1121,6 @@
    "ai_scored": true
   },
   {
-   "id": "846774787f282bc3",
-   "title": "[News] Art Explora/Cité internationale des arts: Residency Programme 2027 (France)",
-   "organization": "Art Explora / Cité internationale des Arts",
-   "country": "France",
-   "url": "https://on-the-move.org/news/art-exploracite-internationale-des-arts-residency-programme-2027-france",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-10-30",
-   "summary": "Art Explora 与巴黎 Cité internationale des Arts 联合推出 2027 年驻留计划，面向全球艺术家、艺术家团体、研究者与策展人，主题聚焦艺术、科学与技术的关系及当代社会生态议题。分 SOLO（仅艺术家）与 COLLECTIVE（艺术家或艺术家+研究者/策展人）两类，驻留期 3 或 6 个月，2027 年 3 月至 2028 年 2 月两期。提供约 50 平方米",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency",
-    "research",
-    "digital_media",
-    "spatial"
-   ],
-   "relevance": 100,
-   "priority": "HIGH",
-   "first_seen": "2026-09-26",
-   "ai_scored": true
-  },
-  {
-   "id": "e6c78a342292e025",
-   "title": "[News] Matsu Biennial 2026 Call for International Artists (Taiwan)",
-   "organization": "Matsu Biennial",
-   "country": "Taiwan",
-   "url": "https://on-the-move.org/news/matsu-biennial-2026-call-international-artists-taiwan",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-10-30",
-   "summary": "第四届马祖双年展将于2027年8月20日至11月7日在台湾连江县马祖群岛举办，现面向全球艺术家公开征集。征集鼓励创作者从外部视角回应马祖的文化保存与延续，将冷战遗产转化为当代艺术对话。无固定主题，可探索三个方向：岛屿（闽东文化、宗教、石屋）、前哨（地缘政治、集体记忆）、海洋（生态、蓝眼泪、海洋废弃物）。项目类型为场域特定装置或参与式创作。入选方案可获最高80万新台币（含税）资助。",
-   "funding": {
-    "fully_funded": false,
-    "stipend": true,
-    "accommodation": null,
-    "travel": null
-   },
-   "categories": [
-    "open_call",
-    "residency",
-    "spatial",
-    "research"
-   ],
-   "relevance": 70,
-   "priority": "LOW",
-   "first_seen": "2026-09-26",
-   "ai_scored": true
-  },
-  {
    "id": "7566a3f639f1f451",
    "title": "Open call for land / ecological art on Eulsukdo, Busan",
    "organization": null,
@@ -1514,32 +1460,6 @@
    "relevance": 0,
    "priority": "LOW",
    "first_seen": "2026-09-26",
-   "ai_scored": true
-  },
-  {
-   "id": "c8b18d402df9ffe2",
-   "title": "[News] Cultivamos Cultura: ‘Bom Dia’ OASis Residency 2027 (Portugal)",
-   "organization": "Cultivamos Cultura",
-   "country": "Portugal",
-   "url": "https://on-the-move.org/news/cultivamos-cultura-bom-dia-oasis-residency-2027-portugal",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-10-30",
-   "summary": "葡萄牙 Cultivamos Cultura 面向国际艺术家、设计师、研究者及跨学科创作者征集 2027 年 Bom Dia OASis 驻留项目。驻地位于 São Luís，强调场域回应与社区参与，探索艺术实践、生态、本地社区与可持续未来之间的关系，尤其欢迎使用本地/自然材料、生态主题及协作实践的项目。入选者将获得最高 500 欧元旅费、住宿与共享厨房、1300 欧元项目费、每日餐补、最高 16",
-   "funding": {
-    "fully_funded": false,
-    "stipend": true,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency",
-    "research",
-    "spatial"
-   ],
-   "relevance": 85,
-   "priority": "HIGH",
-   "first_seen": "2026-10-01",
    "ai_scored": true
   },
   {
@@ -1908,30 +1828,6 @@
    "ai_scored": true
   },
   {
-   "id": "990fded35eb57e77",
-   "title": "[News] Craftwork4.0All: Craft Mobilities 2026–2027",
-   "organization": "Craftwork4.0All",
-   "country": null,
-   "url": "https://on-the-move.org/news/craftwork40all-craft-mobilities-2026-2027",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-10-31",
-   "summary": "Craftwork4.0All 面向手工艺从业者征集 10 天驻留申请，旨在交流、学习并共同创作一件手工艺作品，驻留期为 2026 年 11 月至 2027 年 10 月。每个参与国（克罗地亚、法国、爱尔兰、意大利、葡萄牙、塞尔维亚、斯洛伐克、斯洛文尼亚、西班牙、瑞典）各选一名从业者。资助涵盖差旅、住宿与每日生活补贴，接待机构可获最高 400 欧元材料费。",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency"
-   ],
-   "relevance": 60,
-   "priority": "LOW",
-   "first_seen": "2026-10-06",
-   "ai_scored": true
-  },
-  {
    "id": "27150afedc0149e5",
    "title": "[News] Lendhauer: Projects on ‘Urban Ecologies Coexistence and Control’ 2027 (Austria)",
    "organization": "Lendhauer",
@@ -1959,57 +1855,6 @@
    "ai_scored": true
   },
   {
-   "id": "0cbd89751820ffe1",
-   "title": "[News] MoriCAF: Residency for Curators 2027–28 (Japan)",
-   "organization": "Mori Contemporary Art Foundation (MoriCAF)",
-   "country": "Japan",
-   "url": "https://on-the-move.org/news/moricaf-residency-curators-2027-28-japan",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-10-31",
-   "summary": "森当代艺术基金会（MoriCAF）面向日本境外策展人提供2027年4月至2028年3月间的驻留机会，时长1至3个月（最多90天）。项目支持策展人在日本开展研究，与艺术家、研究者、美术馆、展览、艺术节及替代空间交流，促进日本当代艺术的国际传播。驻留结束前需呈现研究成果，优先考虑与具体未来展览或项目直接相关的研究。申请者需具备五年以上当代艺术策展经验，英语或日语流利。提供住宿、往返机票及最高20万日元",
-   "funding": {
-    "fully_funded": false,
-    "stipend": null,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency",
-    "research",
-    "open_call"
-   ],
-   "relevance": 85,
-   "priority": "HIGH",
-   "first_seen": "2026-10-06",
-   "ai_scored": true
-  },
-  {
-   "id": "59d27cc4432d7076",
-   "title": "[News] Chevening: British Library Coptic Collections Fellowship 2027 (UK)",
-   "organization": "Chevening / British Library",
-   "country": "UK",
-   "url": "https://on-the-move.org/news/chevening-british-library-coptic-collections-fellowship-2027-uk",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-10-27",
-   "summary": "Chevening 与大英图书馆合作的科普特藏品研究奖学金，面向埃及、巴勒斯坦和苏丹的中期职业专业人士，需对科普特手稿遗产与文獻收藏有浓厚兴趣。研究员将在伦敦大英图书馆工作12个月（2027年9月至2028年9月），与亚洲与非洲研究负责人 Michael Erdman 博士合作，调查馆藏科普特手稿、完善编目记录、研究藏品来源并开展公众与社区参与。资助含生活费、往返经济舱机票、活动津贴及最高1000",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": null,
-    "travel": true
-   },
-   "categories": [
-    "research",
-    "residency"
-   ],
-   "relevance": 75,
-   "priority": "MAYBE",
-   "first_seen": "2026-10-06",
-   "ai_scored": true
-  },
-  {
    "id": "ef9c95a17eb35960",
    "title": "[News] NRW KULTURsekretariat: TANZRECHERCHE x SPRUNGBRETT Dance Research Residency and Performance 2027 (Germany)",
    "organization": "NRW KULTURsekretariat (NRWKS) 与 tanz NRW festival",
@@ -2033,31 +1878,6 @@
    ],
    "relevance": 65,
    "priority": "LOW",
-   "first_seen": "2026-10-06",
-   "ai_scored": true
-  },
-  {
-   "id": "ea3484533a65c0b1",
-   "title": "[News] Chevening: Southeast Asian British Library Fellowship 2027–28",
-   "organization": "Chevening / British Library",
-   "country": "United Kingdom",
-   "url": "https://on-the-move.org/news/chevening-southeast-asian-british-library-fellowship-2027-28",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-10-27",
-   "summary": "Chevening 与英国图书馆合办的东南亚英国图书馆研究员计划，面向柬埔寨、老挝、泰国的中期职业专业人士，研究英国图书馆约1840至1950年间柬埔寨文、老挝文、泰文早期印刷藏品（约600-800件），创建原文字符与罗马化元数据，协助编目。为期12个月（2027年9月至2028年9月），提供生活津贴、往返经济舱机票、活动津贴及最高1000英镑项目费用。",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": null,
-    "travel": true
-   },
-   "categories": [
-    "research",
-    "publishing"
-   ],
-   "relevance": 75,
-   "priority": "MAYBE",
    "first_seen": "2026-10-06",
    "ai_scored": true
   },
@@ -2863,30 +2683,6 @@
    ],
    "relevance": 100,
    "priority": "HIGH",
-   "first_seen": "2026-10-16",
-   "ai_scored": true
-  },
-  {
-   "id": "0e193f067dc68574",
-   "title": "[News] Ljubljana UNESCO City of Literature: Writer in the Park Residency 2027 (Slovenia)",
-   "organization": "Ljubljana UNESCO City of Literature",
-   "country": "Slovenia",
-   "url": "https://on-the-move.org/news/ljubljana-unesco-city-literature-writer-park-residency-2027-slovenia",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-10-30",
-   "summary": "卢布尔雅那联合国教科文组织文学之都的\"公园作家\"驻留项目招募2027年两个为期一个月的驻留（3月或11月）。面向已出版至少一部文学作品的境外作家，申请人须与任一联合国教科文组织文学之都有明确关联。提供总计1250欧元（税前）的资助与旅费，以及住宿。",
-   "funding": {
-    "fully_funded": false,
-    "stipend": true,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency"
-   ],
-   "relevance": 60,
-   "priority": "LOW",
    "first_seen": "2026-10-16",
    "ai_scored": true
   },
@@ -7353,6 +7149,594 @@
    "relevance": 0,
    "priority": "LOW",
    "first_seen": "2026-11-26",
+   "ai_scored": true
+  },
+  {
+   "id": "27e75908f061daa2",
+   "title": "[News] Kuopio Dance Festival: International Performance Proposals for 2027 Gala (Finland)",
+   "organization": "Kuopio Dance Festival",
+   "country": "Finland",
+   "url": "https://on-the-move.org/news/kuopio-dance-festival-international-performance-proposals-2027-gala-finland",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-15",
+   "summary": "芬兰库奥皮奥舞蹈节公开征集2027年Gala国际演出作品，面向专业舞蹈创作者，接受8至20分钟的短作品或长作品片段，风格与人数不限，需适合大型舞台及450至1000人正面观众席，并可在共享节目中快速装拆。入选作品将于2027年6月11日至12日在库奥皮奥城市剧院Minna舞台演出三场，演出团队须于6月10日至13日全程到场。主办方承担参演艺术家的旅费、住宿及每日津贴。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 60,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "6d77ac77e421a6a6",
+   "title": "[News] Espacio MNWAL: Residency for Palestinian Artists Living in Palestine (Chile)",
+   "organization": "Espacio MNWAL",
+   "country": "Chile",
+   "url": "https://on-the-move.org/news/espacio-mnwal-residency-palestinian-artists-living-palestine-chile",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2026-12-30",
+   "summary": "智利当代艺术与批判性思维空间 Espacio MNWAL 与 Wonder Cabinet、Darat Nada Atrash 合作，面向现居巴勒斯坦及被占领土的巴勒斯坦裔艺术家征集驻留申请。驻留期为2027年3月15日至4月15日，地点在圣地亚哥 Patronato 社区。提供往返国际机票、旅行保险、住宿、500美元生活费和300美元材料费，以及技术支持、策展指导和工作空间。不要求完成成品，将组",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency",
+    "research",
+    "spatial"
+   ],
+   "relevance": 95,
+   "priority": "HIGH",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "73b44e1031ea8e1f",
+   "title": "[News] George Town Festival: 2027 International Open Call (Malaysia)",
+   "organization": "George Town Festival (GTF)",
+   "country": "Malaysia",
+   "url": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2026-12-31",
+   "summary": "乔治市艺术节2027国际公开征集，邀请马来西亚及全球艺术家和创意团体提交跨类型、跨领域合作方案，主题为“Adanya Bersama”（共存），关注人、自然、文化、国家、传统、生活方式与环境的共存。入选团队将获得当地交通、物流、槟城酒店住宿、演出场地、国际及国内旅费、餐饮及PUSPAL申请支持。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": null,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 75,
+   "priority": "MAYBE",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "27fbb5837f915b28",
+   "title": "[News] ΚΟΙΝΩΝΩ: Residency Responding to Traditional Dovecotes (Greece)",
+   "organization": "ΚΟΙΝΩΝΩ",
+   "country": "Greece",
+   "url": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2026-12-30",
+   "summary": "希腊蒂诺斯岛ΚΟΙΝΩΝΩ机构面向全球艺术家、创作者、研究者及团体征集20天驻留项目，2027年10月在12座传统鸽舍中开展，围绕岛屿建筑、历史、景观与社区进行在地研究与新作创作，最终举办公开展示。主办方承担住宿、往返交通、当地交通及餐饮费用，并提供技术设备与制作资源支持。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": null,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency",
+    "open_call",
+    "research",
+    "spatial"
+   ],
+   "relevance": 85,
+   "priority": "HIGH",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "b67258353cc530a7",
+   "title": "[News] Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
+   "organization": "Narva Art Residency (NART) / Tallinn University",
+   "country": "Estonia",
+   "url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2026-12-28",
+   "summary": "Narva Art Residency与塔林大学研究项目联合征集为期两个月的艺术研究驻留，主题为“共同安全、绿色实践与生计”。艺术家将于2027年5月1日至6月30日在爱沙尼亚纳尔瓦驻留，与研究者和NART合作开展在地参与式艺术项目。面向本地及国际艺术家，涵盖视觉艺术、音乐、表演、建筑、设计、电影等，形式可为表演、装置、影像、行走、工作坊等。提供免费住宿与办公设施、1500欧元研究津贴、最高100",
+   "funding": {
+    "fully_funded": false,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency",
+    "research",
+    "open_call"
+   ],
+   "relevance": 85,
+   "priority": "HIGH",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "a1e3cbeb0ead02c7",
+   "title": "[News] European Commission: Experts for the New European Bauhaus Prizes 2027",
+   "organization": "European Commission",
+   "country": null,
+   "url": "https://on-the-move.org/news/european-commission-experts-new-european-bauhaus-prizes-2027",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2026-12-21",
+   "summary": "欧盟委员会公开征集外部专家，评审2027年新欧洲包豪斯奖（NEB Prizes 2027）申请。专家依据可持续性、包容性、美学三大核心价值及参与式、多层次、跨学科原则评估项目，重点包括创新可持续的学生住房方案，以及日本、巴西、加拿大、墨西哥的国际项目。可申请成为评审团成员。工作时间为2027年3月至5月，评审团6月。专家按每日450欧元固定报酬，每日评审六份申请。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call",
+    "research",
+    "spatial"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "b0922228916a96a3",
+   "title": "[News] MBZUAI: Site-specific Artwork Commission 2027 (UAE)",
+   "organization": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "country": "UAE",
+   "url": "https://on-the-move.org/news/mbzuai-site-specific-artwork-commission-2027-uae",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2026-12-18",
+   "summary": "MBZUAI 面向全球专业艺术家及团队征集阿布扎比校区的大型场域特定悬浮雕塑或装置，作品将纳入永久收藏。主题涵盖阿联酋文化景观、AI 与科学使命、系统与机器艺术史。分两阶段：资格申请与概念开发，入围者获 5000 美元酬金及实地考察，最终制作预算最高 25 万美元。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": true,
+    "accommodation": null,
+    "travel": true
+   },
+   "categories": [
+    "open_call",
+    "spatial",
+    "research"
+   ],
+   "relevance": 85,
+   "priority": "HIGH",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "80ce7ee6fcd9495b",
+   "title": "Studio Program 2027-28",
+   "organization": null,
+   "country": "United States",
+   "url": "http://www.smackmellon.org/",
+   "source": "artconnect",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "纽约布鲁克林Dumbo的艺术家工作室项目始于2000年，为6位纽约市早期职业艺术家提供免费私人工作室、共享制作设施及津贴（视资金而定）。项目为期11个月，2027年9月8日至2028年8月8日，工作室24/7开放，面积250-300平方英尺，不提供住宿。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": true,
+    "accommodation": false,
+    "travel": false
+   },
+   "categories": [
+    "residency",
+    "spatial"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "0ad2fdd416b51e28",
+   "title": "Art Residency – NOVEMBER 2027 – Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-november-2026-colombia_18",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2027年11月艺术驻留机会，具体主办机构、资助条件与申请截止日期均未提供，仅知地点在哥伦比亚、时间为2027年11月。信息不完整，需进一步核实主办方与申请要求。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "bb312df03e242f32",
+   "title": "Art Residency – AUGUST 2027– Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-august-2026-colombia_10",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2027年8月艺术驻留机会，面向艺术家开放。信息未提供主办机构、资助详情及申请截止日期，需进一步核实具体条件与申请要求。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "26b2317e60e6b245",
+   "title": "Art Residency – MARCH 2027 – Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-march-2026-colombia_10",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2027年3月艺术驻留项目开放申请，面向艺术家提供创作空间与交流机会。具体资助内容、申请截止日期及主办机构信息未在标题中明确，需进一步查阅详情。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "62abda94000ba872",
+   "title": "Art Residency – JULY 2027 – Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-july-2026-colombia_8",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2027年7月艺术驻留机会，面向艺术家开放，具体主办机构、资助条件与申请截止日期未在信息中说明。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "b99d2e6c50e2a5e5",
+   "title": "Art Residency – MAY 2027– Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-may-2026-colombia_14",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2027年5月艺术驻留机会，具体主办机构、资助条件与申请截止日期未在信息中说明，需进一步查询详情。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "0bc998bee8cfbe38",
+   "title": "Art Residency – OCTOBER 2027 – Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-october-2026-colombia_17",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2027年10月艺术驻留机会，面向艺术家开放。信息未提供主办机构、资助详情及申请截止日期，需进一步查询具体项目条款。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "e6828c08bfe0dd0b",
+   "title": "Art Residency – SEPTEMBER 2027– Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-september-2026-colombia_14",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2027年9月艺术驻留机会，面向艺术家开放。信息未提供主办机构、资助详情及申请截止日期，需进一步核实具体条件与申请要求。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "8dc9b9b89ba2e207",
+   "title": "Neljä Lab: NÄYTTELYHAKU Elo–joulukuu 2027 | OPEN CALL Aug–Dec 2027 (DL 15.12.) 30.11.2026 Näyttelyhaut",
+   "organization": "Neljä Lab",
+   "country": "Finland",
+   "url": "https://www.artists.fi/fi/nelja-lab-nayttelyhaku-elo-joulukuu-2027-open-call-aug-dec-2027-dl-1512",
+   "source": "artists",
+   "region": "overseas",
+   "deadline": "2026-12-15",
+   "summary": "Neljä Lab 面向 2027 年 8 月至 12 月举办展览的公开征集（NÄYTTELYHAKU），申请截止日期为 2026 年 12 月 15 日。该机会为艺术家提供展览展示平台，具体资助与驻留条件未在信息中明确说明。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "dc836236a025aa73",
+   "title": "Kökarin tai­tei­li­ja­re­si­dens­si / Åland Archipelago Guest Artist Residence (DL 31.12.) 30.11.2026 Residenssit",
+   "organization": "Åland Archipelago Guest Artist Residence / Kökarin taiteilijaresidenssi",
+   "country": "Finland",
+   "url": "https://www.artists.fi/fi/kokarin-taiteilijaresidenssi-aland-archipelago-guest-artist-residence-dl-3112",
+   "source": "artists",
+   "region": "overseas",
+   "deadline": "2026-12-31",
+   "summary": "芬兰奥兰群岛Kökar岛艺术家驻留项目，面向国际艺术家开放申请，截止日期为2026年12月31日。项目提供群岛环境中的创作空间与时间，适合独立出版、媒体考古、数字人文、空间实践及策展研究等方向。具体资助与住宿安排需查阅官方说明。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "c6b463b86d3f8139",
+   "title": "La Manchoza residency, Mexico (DL 31.1.2027) 30.11.2026 Residenssit",
+   "organization": "La Manchoza",
+   "country": "Mexico",
+   "url": "https://www.artists.fi/fi/la-manchoza-residency-mexico-dl-3112027",
+   "source": "artists",
+   "region": "overseas",
+   "deadline": "2027-01-31",
+   "summary": "墨西哥 La Manchoza 驻留项目，面向国际艺术家开放申请，截止日期为2027年1月31日。该项目为艺术家提供在墨西哥创作与交流的机会，具体资助内容、住宿及差旅安排未在信息中明确说明，建议申请者查阅官方详情以确认费用与支持范围。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "140f499859bdecdf",
+   "title": "Greece faces 'most difficult' migrant influx in 48 hours",
+   "organization": null,
+   "country": null,
+   "url": "https://www.chinadaily.com.cn/a/202612/01/WS6b0e251ce4b03ebf8519f95c.html",
+   "source": "chinadaily",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息为希腊面临48小时内最严峻移民涌入的新闻报道，并非艺术驻留、基金、征集或出版机会，与艺术创作及研究无直接关联。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "grant"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "b602316c6f3fccf6",
+   "title": "Artist-in-Residence Tyler Kline",
+   "organization": null,
+   "country": null,
+   "url": "https://neslist.is/artist-in-residence-tyler-kline/",
+   "source": "neslist",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅提及“Artist-in-Residence Tyler Kline”，缺乏主办机构、地点、资助内容、申请要求与截止日期等关键细节，无法确认是否为真实的驻留机会，也无法评估其资助与方向匹配度。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "cd49c63b81c83064",
+   "title": "Artist-in-Residence Gülsen Göskel",
+   "organization": null,
+   "country": null,
+   "url": "https://neslist.is/artist-in-residence-gulsen-goskel/",
+   "source": "neslist",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅提及艺术家驻留项目名称“Artist-in-Residence Gülsen Göskel”，未提供主办机构、国家、截止日期、资助条件或项目详情，无法确认其真实性及具体内容。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "629dbc9081b20e34",
+   "title": "Artist-in-Residence Julia De Vere",
+   "organization": null,
+   "country": null,
+   "url": "https://neslist.is/artist-in-residence-julia-de-vere/",
+   "source": "neslist",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅提及驻留艺术家 Julia De Vere，缺少主办机构、国家、截止日期、资助条件等关键细节，无法确认是否为公开征集的艺术驻留机会。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "e6a9b68d36b22b23",
+   "title": "Ceramic Artist Sana Musasama And Sculptor Michelle Segre Receive 2026 Murray Reich Distinguished Artist Award",
+   "organization": "Murray Reich Distinguished Artist Award",
+   "country": null,
+   "url": "https://www.nyfa.org/news/ceramic-artist-sana-musasama-and-sculptor-michelle-segre-receive-2026-murray-reich-distinguished-artist-award/",
+   "source": "nyfa",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "陶瓷艺术家Sana Musasama和雕塑家Michelle Segre获得2026年Murray Reich杰出艺术家奖。该信息为获奖公告，非公开征集或申请机会，未提供申请截止日期、资助细节或国际参与方式。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
+   "ai_scored": true
+  },
+  {
+   "id": "678acc9ceff5a50c",
+   "title": "Kate Moss Revives One of Her Iconic Runway Dresses at the 2026 Fashion Awards",
+   "organization": null,
+   "country": null,
+   "url": "https://www.vogue.com/article/kate-moss-2026-fashion-awards-mcqueen-gown",
+   "source": "vogue",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息报道Kate Moss在2026年时尚大奖上重现其标志性秀场礼服，属于时尚娱乐新闻，并非艺术驻留、基金、征集或其他艺术机会，与独立出版、媒体考古、数字人文、开源硬件、空间实践、策展或研究均无关。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-01",
    "ai_scored": true
   }
  ]

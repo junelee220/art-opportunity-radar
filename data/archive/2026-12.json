@@ -1,0 +1,254 @@
+[
+ {
+  "id": "846774787f282bc3",
+  "title": "[News] Art Explora/Cité internationale des arts: Residency Programme 2027 (France)",
+  "organization": "Art Explora / Cité internationale des Arts",
+  "country": "France",
+  "url": "https://on-the-move.org/news/art-exploracite-internationale-des-arts-residency-programme-2027-france",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-10-30",
+  "summary": "Art Explora 与巴黎 Cité internationale des Arts 联合推出 2027 年驻留计划，面向全球艺术家、艺术家团体、研究者与策展人，主题聚焦艺术、科学与技术的关系及当代社会生态议题。分 SOLO（仅艺术家）与 COLLECTIVE（艺术家或艺术家+研究者/策展人）两类，驻留期 3 或 6 个月，2027 年 3 月至 2028 年 2 月两期。提供约 50 平方米",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "research",
+   "digital_media",
+   "spatial"
+  ],
+  "relevance": 100,
+  "priority": "HIGH",
+  "first_seen": "2026-09-26",
+  "ai_scored": true
+ },
+ {
+  "id": "e6c78a342292e025",
+  "title": "[News] Matsu Biennial 2026 Call for International Artists (Taiwan)",
+  "organization": "Matsu Biennial",
+  "country": "Taiwan",
+  "url": "https://on-the-move.org/news/matsu-biennial-2026-call-international-artists-taiwan",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-10-30",
+  "summary": "第四届马祖双年展将于2027年8月20日至11月7日在台湾连江县马祖群岛举办，现面向全球艺术家公开征集。征集鼓励创作者从外部视角回应马祖的文化保存与延续，将冷战遗产转化为当代艺术对话。无固定主题，可探索三个方向：岛屿（闽东文化、宗教、石屋）、前哨（地缘政治、集体记忆）、海洋（生态、蓝眼泪、海洋废弃物）。项目类型为场域特定装置或参与式创作。入选方案可获最高80万新台币（含税）资助。",
+  "funding": {
+   "fully_funded": false,
+   "stipend": true,
+   "accommodation": null,
+   "travel": null
+  },
+  "categories": [
+   "open_call",
+   "residency",
+   "spatial",
+   "research"
+  ],
+  "relevance": 70,
+  "priority": "LOW",
+  "first_seen": "2026-09-26",
+  "ai_scored": true
+ },
+ {
+  "id": "c8b18d402df9ffe2",
+  "title": "[News] Cultivamos Cultura: ‘Bom Dia’ OASis Residency 2027 (Portugal)",
+  "organization": "Cultivamos Cultura",
+  "country": "Portugal",
+  "url": "https://on-the-move.org/news/cultivamos-cultura-bom-dia-oasis-residency-2027-portugal",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-10-30",
+  "summary": "葡萄牙 Cultivamos Cultura 面向国际艺术家、设计师、研究者及跨学科创作者征集 2027 年 Bom Dia OASis 驻留项目。驻地位于 São Luís，强调场域回应与社区参与，探索艺术实践、生态、本地社区与可持续未来之间的关系，尤其欢迎使用本地/自然材料、生态主题及协作实践的项目。入选者将获得最高 500 欧元旅费、住宿与共享厨房、1300 欧元项目费、每日餐补、最高 16",
+  "funding": {
+   "fully_funded": false,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "research",
+   "spatial"
+  ],
+  "relevance": 85,
+  "priority": "HIGH",
+  "first_seen": "2026-10-01",
+  "ai_scored": true
+ },
+ {
+  "id": "990fded35eb57e77",
+  "title": "[News] Craftwork4.0All: Craft Mobilities 2026–2027",
+  "organization": "Craftwork4.0All",
+  "country": null,
+  "url": "https://on-the-move.org/news/craftwork40all-craft-mobilities-2026-2027",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-10-31",
+  "summary": "Craftwork4.0All 面向手工艺从业者征集 10 天驻留申请，旨在交流、学习并共同创作一件手工艺作品，驻留期为 2026 年 11 月至 2027 年 10 月。每个参与国（克罗地亚、法国、爱尔兰、意大利、葡萄牙、塞尔维亚、斯洛伐克、斯洛文尼亚、西班牙、瑞典）各选一名从业者。资助涵盖差旅、住宿与每日生活补贴，接待机构可获最高 400 欧元材料费。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency"
+  ],
+  "relevance": 60,
+  "priority": "LOW",
+  "first_seen": "2026-10-06",
+  "ai_scored": true
+ },
+ {
+  "id": "0cbd89751820ffe1",
+  "title": "[News] MoriCAF: Residency for Curators 2027–28 (Japan)",
+  "organization": "Mori Contemporary Art Foundation (MoriCAF)",
+  "country": "Japan",
+  "url": "https://on-the-move.org/news/moricaf-residency-curators-2027-28-japan",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-10-31",
+  "summary": "森当代艺术基金会（MoriCAF）面向日本境外策展人提供2027年4月至2028年3月间的驻留机会，时长1至3个月（最多90天）。项目支持策展人在日本开展研究，与艺术家、研究者、美术馆、展览、艺术节及替代空间交流，促进日本当代艺术的国际传播。驻留结束前需呈现研究成果，优先考虑与具体未来展览或项目直接相关的研究。申请者需具备五年以上当代艺术策展经验，英语或日语流利。提供住宿、往返机票及最高20万日元",
+  "funding": {
+   "fully_funded": false,
+   "stipend": null,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "research",
+   "open_call"
+  ],
+  "relevance": 85,
+  "priority": "HIGH",
+  "first_seen": "2026-10-06",
+  "ai_scored": true
+ },
+ {
+  "id": "59d27cc4432d7076",
+  "title": "[News] Chevening: British Library Coptic Collections Fellowship 2027 (UK)",
+  "organization": "Chevening / British Library",
+  "country": "UK",
+  "url": "https://on-the-move.org/news/chevening-british-library-coptic-collections-fellowship-2027-uk",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-10-27",
+  "summary": "Chevening 与大英图书馆合作的科普特藏品研究奖学金，面向埃及、巴勒斯坦和苏丹的中期职业专业人士，需对科普特手稿遗产与文獻收藏有浓厚兴趣。研究员将在伦敦大英图书馆工作12个月（2027年9月至2028年9月），与亚洲与非洲研究负责人 Michael Erdman 博士合作，调查馆藏科普特手稿、完善编目记录、研究藏品来源并开展公众与社区参与。资助含生活费、往返经济舱机票、活动津贴及最高1000",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": null,
+   "travel": true
+  },
+  "categories": [
+   "research",
+   "residency"
+  ],
+  "relevance": 75,
+  "priority": "MAYBE",
+  "first_seen": "2026-10-06",
+  "ai_scored": true
+ },
+ {
+  "id": "ea3484533a65c0b1",
+  "title": "[News] Chevening: Southeast Asian British Library Fellowship 2027–28",
+  "organization": "Chevening / British Library",
+  "country": "United Kingdom",
+  "url": "https://on-the-move.org/news/chevening-southeast-asian-british-library-fellowship-2027-28",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-10-27",
+  "summary": "Chevening 与英国图书馆合办的东南亚英国图书馆研究员计划，面向柬埔寨、老挝、泰国的中期职业专业人士，研究英国图书馆约1840至1950年间柬埔寨文、老挝文、泰文早期印刷藏品（约600-800件），创建原文字符与罗马化元数据，协助编目。为期12个月（2027年9月至2028年9月），提供生活津贴、往返经济舱机票、活动津贴及最高1000英镑项目费用。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": null,
+   "travel": true
+  },
+  "categories": [
+   "research",
+   "publishing"
+  ],
+  "relevance": 75,
+  "priority": "MAYBE",
+  "first_seen": "2026-10-06",
+  "ai_scored": true
+ },
+ {
+  "id": "0e193f067dc68574",
+  "title": "[News] Ljubljana UNESCO City of Literature: Writer in the Park Residency 2027 (Slovenia)",
+  "organization": "Ljubljana UNESCO City of Literature",
+  "country": "Slovenia",
+  "url": "https://on-the-move.org/news/ljubljana-unesco-city-literature-writer-park-residency-2027-slovenia",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-10-30",
+  "summary": "卢布尔雅那联合国教科文组织文学之都的\"公园作家\"驻留项目招募2027年两个为期一个月的驻留（3月或11月）。面向已出版至少一部文学作品的境外作家，申请人须与任一联合国教科文组织文学之都有明确关联。提供总计1250欧元（税前）的资助与旅费，以及住宿。",
+  "funding": {
+   "fully_funded": false,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency"
+  ],
+  "relevance": 60,
+  "priority": "LOW",
+  "first_seen": "2026-10-16",
+  "ai_scored": true
+ },
+ {
+  "id": "df20340e199c77e0",
+  "title": "K.H. Renlundin museon Open call Siirtymiä -näyttelyyn (DL 11.1.) 30.11.2026 Näyttelyhaut",
+  "organization": "K.H. Renlundin museo",
+  "country": "Finland",
+  "url": "https://www.artists.fi/fi/kh-renlundin-museon-open-call-siirtymia-nayttelyyn-dl-111",
+  "source": "artists",
+  "region": "overseas",
+  "deadline": "2026-01-11",
+  "summary": "芬兰 K.H. Renlundin 博物馆公开征集“Siirtymiä”（过渡/迁移）主题展览作品，面向艺术家征集参展方案，截止日期为2026年1月11日。",
+  "funding": {
+   "fully_funded": null,
+   "stipend": null,
+   "accommodation": null,
+   "travel": null
+  },
+  "categories": [
+   "open_call"
+  ],
+  "relevance": 45,
+  "priority": "LOW",
+  "first_seen": "2026-12-01",
+  "ai_scored": true
+ },
+ {
+  "id": "9d010054c116e6cc",
+  "title": "European Art Contest II Opens Call for Artists: “Where Hope and Peace Meet” (DL 29.3.) 30.11.2026 Taidekilpailut",
+  "organization": null,
+  "country": null,
+  "url": "https://www.artists.fi/fi/european-art-contest-ii-opens-call-artists-where-hope-and-peace-meet-dl-293",
+  "source": "artists",
+  "region": "overseas",
+  "deadline": "2026-03-29",
+  "summary": "欧洲艺术竞赛第二届公开征集艺术家，主题为“希望与和平相遇之处”，面向艺术家征集作品，截止日期为2026年3月29日。信息未明确主办机构、国家及资助细节。",
+  "funding": {
+   "fully_funded": null,
+   "stipend": null,
+   "accommodation": null,
+   "travel": null
+  },
+  "categories": [
+   "open_call"
+  ],
+  "relevance": 45,
+  "priority": "LOW",
+  "first_seen": "2026-12-01",
+  "ai_scored": true
+ }
+]
