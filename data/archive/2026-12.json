@@ -250,5 +250,258 @@
   "priority": "LOW",
   "first_seen": "2026-12-01",
   "ai_scored": true
+ },
+ {
+  "id": "0bdbc5698283cd3e",
+  "title": "[News] EMMA – Creative Center Pforzheim: Designers in Residence 2027 (Germany)",
+  "organization": "EMMA – Creative Center Pforzheim",
+  "country": "Germany",
+  "url": "https://on-the-move.org/news/emma-creative-center-pforzheim-designers-residence-2027-germany",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-02",
+  "summary": "德国普福尔茨海姆市EMMA创意中心联合普福尔茨海姆应用技术大学设计学院及巴登-符腾堡设计中心，面向珠宝、时装、配饰、工业与平面设计等领域的青年设计师提供2027年驻留奖学金。三名入选者将于2027年4月1日至6月30日在EMMA工作，使用设备齐全的工作坊与联合办公空间。奖学金全额资助，含免费住宿、每月1000欧元补贴及旅费，另提供材料费专项补助，成果将在EMMA展出。申请者须大学毕业、年龄不超过3",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "open_call"
+  ],
+  "relevance": 65,
+  "priority": "LOW",
+  "first_seen": "2026-09-26",
+  "ai_scored": true
+ },
+ {
+  "id": "27150afedc0149e5",
+  "title": "[News] Lendhauer: Projects on ‘Urban Ecologies Coexistence and Control’ 2027 (Austria)",
+  "organization": "Lendhauer",
+  "country": "Austria",
+  "url": "https://on-the-move.org/news/lendhauer-projects-urban-ecologies-coexistence-and-control-2027-austria",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-02",
+  "summary": "奥地利 Lendhauer 协会公开征集 2027 年克拉根福 Lendhafen 城市生态主题项目，主题为“城市生态：共存与控制”，探讨公共空间中人类与非人类行动者的关系、包容与排斥、规制与共存等议题。面向奥地利及国际的艺术家、设计师、建筑师、表演者、理论家及跨领域实践者，个人与团体均可申请，欢迎成熟艺术方案及实验性、过程性、协作性方法。入选项目于 2027 年 6 月至 9 月实施，提供最高 ",
+  "funding": {
+   "fully_funded": false,
+   "stipend": true,
+   "accommodation": null,
+   "travel": true
+  },
+  "categories": [
+   "open_call",
+   "residency",
+   "spatial",
+   "research"
+  ],
+  "relevance": 70,
+  "priority": "LOW",
+  "first_seen": "2026-10-06",
+  "ai_scored": true
+ },
+ {
+  "id": "ef9c95a17eb35960",
+  "title": "[News] NRW KULTURsekretariat: TANZRECHERCHE x SPRUNGBRETT Dance Research Residency and Performance 2027 (Germany)",
+  "organization": "NRW KULTURsekretariat (NRWKS) 与 tanz NRW festival",
+  "country": "Germany",
+  "url": "https://on-the-move.org/news/nrw-kultursekretariat-tanzrecherche-x-sprungbrett-dance-research-residency-and-performance",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-03",
+  "summary": "德国北莱茵-威斯特法伦州文化秘书处与 tanz NRW 艺术节联合推出 TANZRECHERCHE x SPRUNGBRETT 舞蹈研究驻留项目，面向新兴艺术家及国际编舞、舞蹈艺术家。提供5000欧元研究资助、2027年4月26日至5月10日为期两周的伍珀塔尔或埃森驻留、场地资源与戏剧构作支持，并覆盖差旅与住宿费用，随后参与5月12日至23日的 tanz nrw 27 艺术节。",
+  "funding": {
+   "fully_funded": false,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "grant",
+   "open_call",
+   "research"
+  ],
+  "relevance": 65,
+  "priority": "LOW",
+  "first_seen": "2026-10-06",
+  "ai_scored": true
+ },
+ {
+  "id": "f6a433aa3cf96a04",
+  "title": "Taiteilijahaku | Call for Artists Neljä Lab (DL 1.11.) 1.10.2026 Näyttelyhaut",
+  "organization": "Neljä Lab",
+  "country": "Finland",
+  "url": "https://www.artists.fi/index%2Ephp/fi/taiteilijahaku-call-artists-nelja-lab-dl-111",
+  "source": "artists",
+  "region": "overseas",
+  "deadline": "2026-11-01",
+  "summary": "Neljä Lab 面向艺术家发起公开征集，邀请提交展览或项目提案。该机会面向国际艺术家开放，具体资助与驻留条件未在信息中明确说明。",
+  "funding": {
+   "fully_funded": null,
+   "stipend": null,
+   "accommodation": null,
+   "travel": null
+  },
+  "categories": [
+   "open_call"
+  ],
+  "relevance": 45,
+  "priority": "LOW",
+  "first_seen": "2026-10-06",
+  "ai_scored": true
+ },
+ {
+  "id": "75e6b2c686906e2d",
+  "title": "[News] Ukraine Solidarity Residencies Programme: Residencies for Palestinian Artists 2027 (Finland)",
+  "organization": "HIAP (Helsinki International Artist Programme) 与 Sumud",
+  "country": "Finland",
+  "url": "https://on-the-move.org/news/ukraine-solidarity-residencies-programme-residencies-palestinian-artists-2027-finland",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-02",
+  "summary": "HIAP与Sumud合作，在芬兰赫尔辛基Cable Factory为巴勒斯坦及巴勒斯坦地区当代视觉艺术家提供为期三个月的驻留（2027年4月12日至7月11日）。该项目属乌克兰团结驻留计划，由芬兰教育与文化部支持。驻留不要求产出新作或展览，重点在于提供时间与空间进行艺术研究并与当地艺术界对话。提供免费工作室、往返旅费、3600欧元工作补助及签证费用支持。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "research"
+  ],
+  "relevance": 75,
+  "priority": "MAYBE",
+  "first_seen": "2026-10-11",
+  "ai_scored": true
+ },
+ {
+  "id": "02dfcaccd604e848",
+  "title": "[News] Roberto Cimetta Fund: Emergency Mobility Grants 2027",
+  "organization": "Roberto Cimetta Fund",
+  "country": null,
+  "url": "https://on-the-move.org/news/roberto-cimetta-fund-emergency-mobility-grants-2027",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-01",
+  "summary": "Roberto Cimetta Fund 面向黎巴嫩、叙利亚、巴勒斯坦、也门和苏丹的艺术家及文化工作者开放紧急流动资助，支持其国际与国内差旅。资助聚焦表演艺术与跨学科实践，涵盖专业培训、创作与驻留、传播与交流三类活动。每笔资助最高600欧元，用于交通、签证及领事费用和基本每日津贴；住宿由接待机构视情况提供。申请者须年满18岁，个人与团体均可，文化机构仅可作为接待方参与。",
+  "funding": {
+   "fully_funded": false,
+   "stipend": true,
+   "accommodation": null,
+   "travel": true
+  },
+  "categories": [
+   "grant",
+   "residency"
+  ],
+  "relevance": 55,
+  "priority": "LOW",
+  "first_seen": "2026-10-11",
+  "ai_scored": true
+ },
+ {
+  "id": "a59a91176f1f07cb",
+  "title": "Taiteilijahaku | Call for Artists Neljä Lab (DL 1.11.) 1.10.2026 Näyttelyhaut",
+  "organization": "Neljä Lab",
+  "country": "Finland",
+  "url": "https://www.artists.fi/fi/taiteilijahaku-call-artists-nelja-lab-dl-111",
+  "source": "artists",
+  "region": "overseas",
+  "deadline": "2026-11-01",
+  "summary": "Neljä Lab 面向艺术家发起公开征集，邀请提交展览相关提案。该机会位于芬兰，截止日期为2026年11月1日。适合寻求展览展示与实验性创作平台的国际艺术家申请，具体资助与驻留条件需进一步确认。",
+  "funding": {
+   "fully_funded": null,
+   "stipend": null,
+   "accommodation": null,
+   "travel": null
+  },
+  "categories": [
+   "open_call"
+  ],
+  "relevance": 45,
+  "priority": "LOW",
+  "first_seen": "2026-10-11",
+  "ai_scored": true
+ },
+ {
+  "id": "7d2ab65449613800",
+  "title": "[News] Sanford Underground Research Facility: Artist-in-Residence 2027 (USA)",
+  "organization": "Sanford Underground Research Facility (SURF)",
+  "country": "USA",
+  "url": "https://on-the-move.org/news/sanford-underground-research-facility-artist-residence-2027-usa",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-01",
+  "summary": "美国桑福德地下研究设施（SURF）与黑山州立大学合作，招募2027年驻留艺术家。艺术家将深入地下4850英尺的实验室，以物理、生物、地质和工程实验为灵感进行跨学科创作。驻留包含四周夏季访问、秋季展览与讲座、5000美元津贴、最高5000美元项目资助，以及差旅、住宿和最高7000美元作品运输费用。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "research"
+  ],
+  "relevance": 95,
+  "priority": "HIGH",
+  "first_seen": "2026-10-21",
+  "ai_scored": true
+ },
+ {
+  "id": "0c0b3e9ff1071b19",
+  "title": "[News] Playful Obscura Arthouse Games Residency 2027 for Artists in Africa (Ethiopia)",
+  "organization": "Goethe-Institut, A MAZE., Creative HUB Ethiopia, British Council, Alliance Ethio-Française",
+  "country": "Ethiopia",
+  "url": "https://on-the-move.org/news/playful-obscura-arthouse-games-residency-2027-artists-africa-ethiopia",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-01",
+  "summary": "Playful Obscura Arthouse Games Residency 2027 面向非洲艺术家，聚焦艺术游戏与趣味媒体，2027年1月25日至2月14日在埃塞俄比亚亚的斯亚贝巴举办为期三周驻留，同期接待两位艺术家。提供住宿、往返机票及地面交通、共享工作空间、最高1000欧元制作费和300欧元津贴，作品将在2027年柏林A MAZE.展出。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "digital_media",
+   "open_call"
+  ],
+  "relevance": 85,
+  "priority": "HIGH",
+  "first_seen": "2026-10-26",
+  "ai_scored": true
+ },
+ {
+  "id": "e2f7e731523f6266",
+  "title": "[News] Youth Policy Dialogue 2027 on ‘AI and Music’ (Netherlands)",
+  "organization": "European Union / ESNS",
+  "country": "Netherlands",
+  "url": "https://on-the-move.org/news/youth-policy-dialogue-2027-ai-and-music-netherlands",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-02",
+  "summary": "欧盟面向18-30岁居住在欧洲的年轻人招募30名参与者，参加在荷兰格罗宁根举办的2027青年政策对话，主题为“AI与音乐”，与欧盟委员Glenn Micallef共同探讨AI在音乐领域的机遇、公平使用及技能支持，为欧盟文化创意领域AI战略提供建议。提供差旅、住宿及餐饮。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": false,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "research",
+   "digital_media"
+  ],
+  "relevance": 55,
+  "priority": "LOW",
+  "first_seen": "2026-11-06",
+  "ai_scored": true
  }
 ]
