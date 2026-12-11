@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T11:15:24+00:00",
+ "updated_at": "2026-12-11T18:55:00+00:00",
  "items": [
   {
    "id": "31f1d497e98a1cbe",
@@ -824,33 +824,6 @@
    "relevance": 40,
    "priority": "LOW",
    "first_seen": "2026-09-18",
-   "ai_scored": true
-  },
-  {
-   "id": "95775ddeb709cd0c",
-   "title": "[News] European Media Art Platform Residency Programme 2027",
-   "organization": "European Media Art Platform (EMAP)",
-   "country": "European Union",
-   "url": "https://on-the-move.org/news/european-media-art-platform-residency-programme-2027",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-06",
-   "summary": "欧洲媒体艺术平台（EMAP）2027驻留计划由欧盟创意欧洲计划共同资助，面向数字、媒体、机器人及生物艺术领域的艺术家、双人组合与团体。入选者将在15家欧洲主办机构之一进行为期两个月的创作驻留，需与合作伙伴共同创作。资助含4000欧元艺术家津贴、2000欧元合作者津贴、4000欧元项目预算、住宿及旅费，并受邀参加西班牙LABoral启动会议。申请者须为欧盟或创意欧洲合格国家的居民或纳税人，在读本硕学",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency",
-    "digital_media",
-    "research",
-    "spatial"
-   ],
-   "relevance": 100,
-   "priority": "HIGH",
-   "first_seen": "2026-09-21",
    "ai_scored": true
   },
   {
@@ -2479,33 +2452,6 @@
    ],
    "relevance": 60,
    "priority": "LOW",
-   "first_seen": "2026-10-16",
-   "ai_scored": true
-  },
-  {
-   "id": "dbf1a3b92acec1d7",
-   "title": "[News] Dresden University of Technology/The Schaufler Foundation: Schaufler Lab@TU Dresden 2027 Residency (Germany)",
-   "organization": "Dresden University of Technology / The Schaufler Foundation",
-   "country": "Germany",
-   "url": "https://on-the-move.org/news/dresden-university-technologythe-schaufler-foundation-schaufler-labtu-dresden-2027-residency",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-09",
-   "summary": "德累斯顿工业大学与Schaufler基金会联合项目Schaufler Lab@TU Dresden招募2027年4月起的六个月艺术家驻留，面向媒体艺术、观念艺术、表演等领域的国际艺术家，主题为“转型中的能源文化”。驻留提供每月3000欧元净额奖学金、校园工作室、2027年秋季大学画廊个展及最高1万欧元制作资助，并协助寻找住宿，可与研究人员合作开展艺术研究。",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": true,
-    "travel": false
-   },
-   "categories": [
-    "residency",
-    "research",
-    "digital_media",
-    "spatial"
-   ],
-   "relevance": 100,
-   "priority": "HIGH",
    "first_seen": "2026-10-16",
    "ai_scored": true
   },
@@ -4461,32 +4407,6 @@
    ],
    "relevance": 85,
    "priority": "HIGH",
-   "first_seen": "2026-11-06",
-   "ai_scored": true
-  },
-  {
-   "id": "54ac593acf7647e2",
-   "title": "[News] Leitrim Sculpture Centre: Exhibition Residencies for Visual Artists 2027 (Ireland)",
-   "organization": "Leitrim Sculpture Centre",
-   "country": "Ireland",
-   "url": "https://on-the-move.org/news/leitrim-sculpture-centre-exhibition-residencies-visual-artists-2027-ireland",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-09",
-   "summary": "爱尔兰Leitrim雕塑中心与Leitrim郡议会合作，为视觉艺术家提供最多4个2027年展览驻留名额，驻留最长8周，时间在2027年2月中至11月中。提供4000欧元艺术家费、私人工作室公寓住宿、宽带、中心设施使用权、每月最多20小时技术支持和策展支持，驻留结束时举办个展。面向国际艺术家开放。",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": true,
-    "travel": false
-   },
-   "categories": [
-    "residency",
-    "open_call",
-    "spatial"
-   ],
-   "relevance": 75,
-   "priority": "MAYBE",
    "first_seen": "2026-11-06",
    "ai_scored": true
   },
@@ -7904,6 +7824,397 @@
    "relevance": 0,
    "priority": "LOW",
    "first_seen": "2026-12-06",
+   "ai_scored": true
+  },
+  {
+   "id": "839e2ced97ee01a3",
+   "title": "[News] CultureAndHealth Platform: European Call for Projects in Culture and Health 2026-2027 (Remote)",
+   "organization": "CultureAndHealth Platform",
+   "country": null,
+   "url": "https://on-the-move.org/news/cultureandhealth-platform-european-call-projects-culture-and-health-2026-2027-remote",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-31",
+   "summary": "CultureAndHealth平台发起第二届欧洲文化与健康项目征集，支持艺术家及艺术团体与健康、护理、教育、社区等非文化机构合作，共同设计改善个体或社区身心健康的项目。共设8个8000欧元工作资助，2027年5-6月起发放。申请者须居住在所列欧洲及邻国，项目须在符合资格的国家实施。艺术家日活动差旅报销上限350欧元，住宿全额承担（出席率需达80%）。分两阶段评审。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "grant",
+    "open_call",
+    "research"
+   ],
+   "relevance": 60,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "c3b4c78ab08c8940",
+   "title": "[News] Villa Karo: Peer Mentoring in Music and Visual Art (Benin)",
+   "organization": "Villa Karo (Finnish Institute for West Africa)",
+   "country": "Benin",
+   "url": "https://on-the-move.org/news/villa-karo-peer-mentoring-music-and-visual-art-benin",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2026-12-20",
+   "summary": "Villa Karo 芬兰西非研究所面向早期职业音乐与视觉艺术家征集同行导师驻留项目，2027年8月16日至10月10日在贝宁大波波进行为期8周的跨文化驻留。芬兰（瑞典语）与西非（英语）各选一位艺术家共同生活创作，促进同行指导与跨文化合作。提供免费驻留及1200欧元旅行补助，无申请费。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": null,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 75,
+   "priority": "MAYBE",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "db5abb29e99d93f1",
+   "title": "[News] EIT Culture & Creativity: Resilience Roadmaps Funding for Pilot Projects with Communities",
+   "organization": "EIT Culture & Creativity",
+   "country": null,
+   "url": "https://on-the-move.org/news/eit-culture-creativity-resilience-roadmaps-funding-pilot-projects-communities",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-25",
+   "summary": "EIT Culture & Creativity 征集“韧性路线图”试点项目提案，支持10个由文化创意机构与公共部门组成的联合体，围绕代际公平、气候正义或社区凝聚三大主题，与至少65名社区参与者共同设计、测试并巩固本地化韧性路线图，为期18个月，需开展至少六次结构化学习与参与活动。每个项目最高获12.75万欧元资助，可用于差旅、住宿及生活费用。申请方须为欧盟成员国、海外国家地区或Horizon E",
+   "funding": {
+    "fully_funded": false,
+    "stipend": null,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "grant",
+    "research"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "9adf400f79124867",
+   "title": "2027 Artist in Residence",
+   "organization": "Canadian Clay & Glass Gallery",
+   "country": "Canada",
+   "url": "https://www.theclayandglass.ca/",
+   "source": "artconnect",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "加拿大陶土与玻璃美术馆面向边缘化新兴艺术家开放2027年驻留申请，由TD银行支持，招募两位艺术家进行为期8周的全额资助驻留，提供工作室、双周津贴、材料与导师指导，并需参与公共项目及制作数字内容。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency",
+    "digital_media"
+   ],
+   "relevance": 75,
+   "priority": "MAYBE",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "48a869c125a494e4",
+   "title": "Studio Residency Stipend 2027",
+   "organization": null,
+   "country": "Switzerland",
+   "url": "https://bibliothekandreaszuest.net/en",
+   "source": "artconnect",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "瑞士东部海拔约1110米山间旅馆Alpenhof提供工作室驻留，俯瞰莱茵河谷与博登湖，可使用Bibliothek Andreas Züst图书馆、共享工作室等空间，面向跨学科研究与创作探索，以知识场所为灵感。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": true,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency",
+    "research"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "fa56ee676f95aba9",
+   "title": "Barcelona Spring Residency 2027",
+   "organization": "R.A.R.O. Barcelona",
+   "country": "Spain",
+   "url": "https://www.esrarobarcelona.com/home-barce-eng",
+   "source": "artconnect",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "R.A.R.O. Barcelona 面向所有学科和国籍的艺术家开放2027年春季驻留项目申请，驻地位于巴塞罗那市中心的 Casa R.A.R.O.，提供艺术研究、实验与创作的空间。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency",
+    "research"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "292d64e67709b1ab",
+   "title": "Art Residency – DECEMBER 2026 – Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-december-2026-colombia_18",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2026年12月艺术驻留项目，面向艺术家开放申请。具体主办机构、资助条件及截止日期未在信息中说明，需进一步查询项目详情。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "48ea7555d6937ed4",
+   "title": "Announcing The 2026 Atlanta Awardees",
+   "organization": null,
+   "country": null,
+   "url": "https://artadia.org/news/announcing-the-2026-atlanta-awardees/",
+   "source": "artadia",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息仅宣布2026年亚特兰大获奖者名单，未提供主办机构、申请资格、资助内容或截止日期等具体机会细节，无法判断是否为可申请的驻留、基金或征集项目。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "958034b24aaa7720",
+   "title": "OPEN CALL 2027 Mäen periferian näyttelyhaku Kemi (DL 27.12.) 8.12.2026 Näyttelyhaut",
+   "organization": null,
+   "country": "Finland",
+   "url": "https://www.artists.fi/fi/open-call-2027-maen-periferian-nayttelyhaku-kemi-dl-2712",
+   "source": "artists",
+   "region": "overseas",
+   "deadline": "2026-12-27",
+   "summary": "芬兰凯米（Kemi）公开征集2027年展览项目，面向艺术家征集展览方案，申请截止日期为2026年12月27日。信息较为简略，未明确说明资助、住宿或差旅支持情况。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "7ddbfb20c084a7be",
+   "title": "Residency Coggiola Art Residence I Italien",
+   "organization": "Coggiola Art Residence",
+   "country": "Italy",
+   "url": "https://bkf.dk/residency-coggiola-art-residence-i-italien/",
+   "source": "bkf",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "意大利Coggiola艺术驻留项目，面向艺术家提供创作空间与驻地机会。具体资助内容、申请截止日期及国际申请资格未在信息中明确，需进一步查阅官方详情。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "6f5bf9d71ea270ba",
+   "title": "Air Open Call Forskningssamarbejdet Jordforbindelser I Foraaret 2027",
+   "organization": null,
+   "country": "Denmark",
+   "url": "https://bkf.dk/air-open-call-forskningssamarbejdet-jordforbindelser-i-foraaret-2027/",
+   "source": "bkf",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "丹麦语公开征集，标题意为“2027年春季土壤联系研究合作”，面向艺术家或研究者征集与土壤、生态及跨学科研究相关的合作项目，具体资助与驻留细节未在标题中说明。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call",
+    "research"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "cb38dd381fed83da",
+   "title": "Introduction to the Exhibition Zanele Muholi – Hasselblad Award 2026",
+   "organization": "Hasselblad Foundation",
+   "country": "Sweden",
+   "url": "https://www.hasselbladfoundation.org/en/event/introduction-to-the-exhibition-zanele-muholi-hasselblad-award-2026-8/",
+   "source": "hasselbladfoundation",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "介绍2026年哈苏奖得主Zanele Muholi的展览信息，属于展览公告而非艺术机会征集。未提供申请截止日期、资助或驻留详情，与独立出版、媒体考古、数字人文等方向无直接关联。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "64a402516e24648d",
+   "title": "Artist-in-Residence Susie (9) Zhu",
+   "organization": null,
+   "country": null,
+   "url": "https://neslist.is/artist-in-residence-susie-9-zhu/",
+   "source": "neslist",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅提及艺术家驻留项目名称“Artist-in-Residence Susie (9) Zhu”，未提供主办机构、国家、截止日期、资助条件或项目详情，无法确认是否为真实公开的驻留机会。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "2d60f55b017b37ae",
+   "title": "Nyfa Fiscal Sponsorship Is Honored To Support These 26 New York State Council On The Arts Nysca Grantees",
+   "organization": "NYFA (New York Foundation for the Arts)",
+   "country": "United States",
+   "url": "https://www.nyfa.org/news/nyfa-fiscal-sponsorship-is-honored-to-support-these-26-new-york-state-council-on-the-arts-nysca-grantees/",
+   "source": "nyfa",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "纽约艺术基金会（NYFA）财政赞助项目宣布支持26个获得纽约州艺术委员会（NYSCA）资助的项目。这是对已获资助者的背书公告，而非面向公众的开放申请机会，无明确截止日期或申请通道。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "grant"
+   ],
+   "relevance": 15,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "5af1528fe5b79036",
+   "title": "A song that will play on: Memorial scholarship honors Staten Island artist Christopher Dillon Micha",
+   "organization": null,
+   "country": "United States",
+   "url": "https://sundogtheatre.org/press-articles/a-song-that-will-play-on-memorial-scholarship-honors-staten-island-artist-christopher-dillon-micha/",
+   "source": "sundogtheatre",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "纪念奖学金，纪念斯塔滕岛艺术家Christopher Dillon Micha，可能与艺术创作或学习资助相关，但信息不完整，缺乏申请细节、截止日期和资助范围。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "grant"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "74396a834c130a38",
+   "title": "The 2027 Critics Choice Awards Nominees Are Out! See Them All Here",
+   "organization": null,
+   "country": null,
+   "url": "https://www.vogue.com/article/2027-critics-choice-awards-nomination-list-2026-12-4#intcid=d1bbc0e5-6098-4656-b8d5-a542db8baa7d",
+   "source": "vogue",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息为2027年评论家选择奖提名名单公布，属于娱乐新闻，并非面向艺术家的驻留、基金、征集或出版机会，与独立出版、媒体考古、数字人文、开源硬件、空间实践或策展研究无直接关联。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-11",
    "ai_scored": true
   }
  ]

@@ -503,5 +503,85 @@
   "priority": "LOW",
   "first_seen": "2026-11-06",
   "ai_scored": true
+ },
+ {
+  "id": "95775ddeb709cd0c",
+  "title": "[News] European Media Art Platform Residency Programme 2027",
+  "organization": "European Media Art Platform (EMAP)",
+  "country": "European Union",
+  "url": "https://on-the-move.org/news/european-media-art-platform-residency-programme-2027",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-06",
+  "summary": "欧洲媒体艺术平台（EMAP）2027驻留计划由欧盟创意欧洲计划共同资助，面向数字、媒体、机器人及生物艺术领域的艺术家、双人组合与团体。入选者将在15家欧洲主办机构之一进行为期两个月的创作驻留，需与合作伙伴共同创作。资助含4000欧元艺术家津贴、2000欧元合作者津贴、4000欧元项目预算、住宿及旅费，并受邀参加西班牙LABoral启动会议。申请者须为欧盟或创意欧洲合格国家的居民或纳税人，在读本硕学",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "digital_media",
+   "research",
+   "spatial"
+  ],
+  "relevance": 100,
+  "priority": "HIGH",
+  "first_seen": "2026-09-21",
+  "ai_scored": true
+ },
+ {
+  "id": "dbf1a3b92acec1d7",
+  "title": "[News] Dresden University of Technology/The Schaufler Foundation: Schaufler Lab@TU Dresden 2027 Residency (Germany)",
+  "organization": "Dresden University of Technology / The Schaufler Foundation",
+  "country": "Germany",
+  "url": "https://on-the-move.org/news/dresden-university-technologythe-schaufler-foundation-schaufler-labtu-dresden-2027-residency",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-09",
+  "summary": "德累斯顿工业大学与Schaufler基金会联合项目Schaufler Lab@TU Dresden招募2027年4月起的六个月艺术家驻留，面向媒体艺术、观念艺术、表演等领域的国际艺术家，主题为“转型中的能源文化”。驻留提供每月3000欧元净额奖学金、校园工作室、2027年秋季大学画廊个展及最高1万欧元制作资助，并协助寻找住宿，可与研究人员合作开展艺术研究。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": false
+  },
+  "categories": [
+   "residency",
+   "research",
+   "digital_media",
+   "spatial"
+  ],
+  "relevance": 100,
+  "priority": "HIGH",
+  "first_seen": "2026-10-16",
+  "ai_scored": true
+ },
+ {
+  "id": "54ac593acf7647e2",
+  "title": "[News] Leitrim Sculpture Centre: Exhibition Residencies for Visual Artists 2027 (Ireland)",
+  "organization": "Leitrim Sculpture Centre",
+  "country": "Ireland",
+  "url": "https://on-the-move.org/news/leitrim-sculpture-centre-exhibition-residencies-visual-artists-2027-ireland",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-09",
+  "summary": "爱尔兰Leitrim雕塑中心与Leitrim郡议会合作，为视觉艺术家提供最多4个2027年展览驻留名额，驻留最长8周，时间在2027年2月中至11月中。提供4000欧元艺术家费、私人工作室公寓住宿、宽带、中心设施使用权、每月最多20小时技术支持和策展支持，驻留结束时举办个展。面向国际艺术家开放。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": false
+  },
+  "categories": [
+   "residency",
+   "open_call",
+   "spatial"
+  ],
+  "relevance": 75,
+  "priority": "MAYBE",
+  "first_seen": "2026-11-06",
+  "ai_scored": true
  }
 ]
