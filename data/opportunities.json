@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T18:55:00+00:00",
+ "updated_at": "2026-12-16T13:53:15+00:00",
  "items": [
   {
    "id": "31f1d497e98a1cbe",
@@ -2773,33 +2773,6 @@
    "ai_scored": true
   },
   {
-   "id": "aaf482e3361a76a4",
-   "title": "[News] Sixi Museum: Sixi International Artist-In-Residence 2027 (China)",
-   "organization": "Sixi Museum",
-   "country": "China",
-   "url": "https://on-the-move.org/news/sixi-museum-sixi-international-artist-residence-2027-china",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-15",
-   "summary": "四禧美术馆面向国际艺术家征集2027年驻留申请，驻留地点为南京，时间为2027年3月至5月及9月至11月。主题包括移民历史的当代回响、跨媒介互文与介入。提供市中心公寓与郊区阁楼工作室，支持签证、往返机票、保险、住宿、材料费及人员协助，并协助对接本地艺术界，驻留结束可参与展览。面向全学科艺术家，需年满18岁，具备足够中英文沟通能力。",
-   "funding": {
-    "fully_funded": true,
-    "stipend": null,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency",
-    "research",
-    "spatial",
-    "digital_media"
-   ],
-   "relevance": 95,
-   "priority": "HIGH",
-   "first_seen": "2026-10-21",
-   "ai_scored": true
-  },
-  {
    "id": "97460988ce921d94",
    "title": "[News] Hordaland Kunstsenter: Artist Residency 2027/2028 for Nordic- and Baltic-based Artists (Norway)",
    "organization": "Hordaland Kunstsenter",
@@ -3534,31 +3507,6 @@
    "ai_scored": true
   },
   {
-   "id": "fc05953a985f172f",
-   "title": "[News] Villa Pérochon: Encounters of Young International Photography Residency and Exhibition 2027 (France)",
-   "organization": "Villa Pérochon",
-   "country": "France",
-   "url": "https://on-the-move.org/news/villa-perochon-encounters-young-international-photography-residency-and-exhibition-2027-france",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-15",
-   "summary": "法国尼奥尔的Villa Pérochon面向新兴国际摄影师征集2027年驻留与展览项目。驻留期为2027年3月26日至4月12日，由Simon Brodbeck与Lucie de Barbuat指导，成果将于2027年4月10日至5月31日在Bernard d'Agesci博物馆展出。提供往返旅费、材料、食宿及早餐晚餐，另含400欧元驻留补助与400欧元展览费，并可使用专业暗房与数字工作室。",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency",
-    "open_call"
-   ],
-   "relevance": 55,
-   "priority": "LOW",
-   "first_seen": "2026-11-01",
-   "ai_scored": true
-  },
-  {
    "id": "9e7d3ac80fde66ae",
    "title": "[News] 2200: 2027 Residency for Emerging Artists (Switzerland)",
    "organization": "2200",
@@ -4088,30 +4036,6 @@
     "grant"
    ],
    "relevance": 0,
-   "priority": "LOW",
-   "first_seen": "2026-11-01",
-   "ai_scored": true
-  },
-  {
-   "id": "7271004d8593b46d",
-   "title": "Carter Manny Award Nov 15, 2026",
-   "organization": null,
-   "country": null,
-   "url": "https://www.grahamfoundation.org/grant_programs/?mode=award",
-   "source": "grahamfoundation",
-   "region": "overseas",
-   "deadline": "2026-11-15",
-   "summary": "Carter Manny Award 是一项艺术奖项机会，截止日期为2026年11月15日。现有信息未提供主办机构、国家、资助详情或具体类别，无法确认其是否属于驻留、基金或征集类型。",
-   "funding": {
-    "fully_funded": null,
-    "stipend": null,
-    "accommodation": null,
-    "travel": null
-   },
-   "categories": [
-    "open_call"
-   ],
-   "relevance": 45,
    "priority": "LOW",
    "first_seen": "2026-11-01",
    "ai_scored": true
@@ -8215,6 +8139,589 @@
    "relevance": 0,
    "priority": "LOW",
    "first_seen": "2026-12-11",
+   "ai_scored": true
+  },
+  {
+   "id": "7da9f13fc911215e",
+   "title": "[News] European Alliance of Academies: Re:Create Europe Residencies 2027 ‘Recovery from War and Aggression’ (Bulgaria, Poland)",
+   "organization": "European Alliance of Academies",
+   "country": "Bulgaria, Poland",
+   "url": "https://on-the-move.org/news/european-alliance-academies-recreate-europe-residencies-2027-recovery-war-and-aggression",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-31",
+   "summary": "欧洲学院联盟Re:Create Europe 2027驻留项目，主题为“从战争与侵略中恢复”，在保加利亚布尔加斯和波兰克拉科夫举办艺术家驻留及文化从业者专业发展驻留，探讨艺术在抵抗、韧性与文化政策转型中的作用。面向约1-5年经验的国际新兴艺术家与文化从业者，提供住宿、旅费、津贴与制作支持。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency",
+    "research"
+   ],
+   "relevance": 75,
+   "priority": "MAYBE",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "4e4e5fc5542738f1",
+   "title": "[News] AOYF/Centre de la photographie Genève: 7th AOYF Human Rights Photography Prize (Switzerland)",
+   "organization": "Act On Your Future Foundation (AOYF) / Centre de la photographie Genève (CPG)",
+   "country": "Switzerland",
+   "url": "https://on-the-move.org/news/aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-photography-prize-switzerland",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2026-12-20",
+   "summary": "第七届AOYF人权摄影奖，主题为“后真相：现实存疑”，由AOYF与日内瓦摄影中心合作举办，首次面向全球公开征集。免费申请，18岁以上不限国籍与居住地。五位入围者将在日内瓦举办联展，冠军获1万瑞士法郎，其余四位各获1000瑞士法郎，并提供制作、策展及差旅住宿支持。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 75,
+   "priority": "MAYBE",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "21a906f48f3aa47a",
+   "title": "[News] Rencontres Audiovisuelles: Video Mapping Awards 2027 (France)",
+   "organization": "Rencontres Audiovisuelles",
+   "country": "France",
+   "url": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-04",
+   "summary": "法国Rencontres Audiovisuelles主办的Video Mapping Awards 2027征集2026年公开展示过的视频映射作品，时长不超过30分钟，奖项为荣誉性质。入选作品代表可获里尔住宿（2027年4月9-10日）、交通补助及IBSIC会议认证。面向所有创作者开放，新兴艺术家奖要求从业不足三年且作品不超过三件。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": false,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "open_call",
+    "digital_media",
+    "spatial"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "906097131540dd21",
+   "title": "[News] TEJA: 2027 Emergency Residencies Programme for Visual Artists and Cultural Practitioners living in Palestine (Spain)",
+   "organization": "TEJA (Red TEJA)",
+   "country": "Spain",
+   "url": "https://on-the-move.org/news/teja-2027-emergency-residencies-programme-visual-artists-and-cultural-practitioners-living",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-10",
+   "summary": "TEJA 面向居住在巴勒斯坦的视觉艺术家与文化从业者推出2027年紧急驻留项目，在西班牙马德里、巴塞罗那或科尔多瓦提供两期三个月驻留，另为加沙艺术家提供四期一个月驻留（邀请制）。项目全额资助，含签证保险、往返旅费、住宿与工作空间、每月1300欧元津贴及最高1000欧元制作费，并提供策展、法律与心理支持。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 75,
+   "priority": "MAYBE",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "56c88ecc95811bd1",
+   "title": "Foundation of Lower Saxony grant for media art",
+   "organization": "Foundation of Lower Saxony",
+   "country": "Germany",
+   "url": "https://www.e-flux.com/announcements/6785727/foundation-of-lower-saxony-grant-for-media-art",
+   "source": "e-flux",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "下萨克森州基金会媒体艺术资助项目，面向媒体艺术创作与研究，支持艺术家开展媒体艺术相关项目。具体截止日期与资助细节未在信息中明确。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "grant",
+    "digital_media"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "b6d73601ccba212d",
+   "title": "Art Residency – FEBRUARY 2027 – Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-march-2027-colombia",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2027年2月艺术驻留机会，信息仅含标题，未提供主办机构、资助详情、申请条件及截止日期，需进一步核实。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "3270e8411e84f266",
+   "title": "Art Residency – JANUARY 2027 – Colombia",
+   "organization": null,
+   "country": "Colombia",
+   "url": "https://rivet.es/calls/view/copy-of-art-residency-march-2027-colombia_1",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "哥伦比亚2027年1月艺术驻留机会，面向艺术家开放。信息仅含标题，未提供主办机构、资助详情、申请要求及截止日期，需进一步核实。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "339f6ce3ec840c7f",
+   "title": "Kathmandu International Artist in Residency (KIAR 2027 - autumn)",
+   "organization": "Kathmandu International Artist in Residency (KIAR)",
+   "country": "Nepal",
+   "url": "https://rivet.es/calls/view/copy-of-kathmandu-international-artist-in-residency-kiar-2027",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "加德满都国际艺术家驻留项目（KIAR 2027秋季）面向国际艺术家开放，提供在尼泊尔加德满都的驻留创作机会。信息仅含项目名称，未提供具体截止日期、资助内容或申请细节，需进一步查询官方渠道确认。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 50,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "45e294157746a5dd",
+   "title": "Art Print Residency / Spring- Barcelona 2027 / La Maldita Estampa.",
+   "organization": "La Maldita Estampa",
+   "country": "Spain",
+   "url": "https://rivet.es/calls/view/copy-of-art-print-residency-winter-spring-barcelona-2027-la-maldita-estampa_2",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "La Maldita Estampa 在巴塞罗那举办的 Art Print Residency（2027年春季），面向版画/印刷艺术创作者，提供驻留创作机会。信息未明确资助、住宿、差旅及截止日期，需向主办方核实具体条件与申请方式。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency",
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "20036600fccc5ee3",
+   "title": "London Artist Showcase – Open Call (Arrival Gallery)",
+   "organization": "Arrival Gallery",
+   "country": "United Kingdom",
+   "url": "https://rivet.es/calls/view/london-artist-showcase-open-call-arrival-gallery",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "伦敦 Arrival Gallery 面向艺术家开放征集，用于 London Artist Showcase 展览展示机会。信息未提供截止日期、资助情况及国际艺术家资格细节，需进一步核实。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "9f8bd7306ffc5303",
+   "title": "2027-2028 A4 Residency Art Center International Residency Program",
+   "organization": "A4 Residency Art Center",
+   "country": null,
+   "url": "https://rivet.es/calls/view/2027-2028-a4-residency-art-center-international-residency-program",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "A4 Residency Art Center 面向国际艺术家开放 2027-2028 年度驻留项目申请，提供创作空间与交流平台。具体资助内容、申请截止日期及所在国家未在信息中说明，需查阅官方公告确认。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 50,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "f902768a5b275330",
+   "title": "Al-Tiba9 Art Magazine Issue23 | Call For Artists",
+   "organization": "Al-Tiba9 Art Magazine",
+   "country": null,
+   "url": "https://rivet.es/calls/view/copy-of-al-tiba9-art-magazine-issue23-call-for-artists",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Al-Tiba9 Art Magazine 第23期公开征集艺术家作品，面向国际艺术家开放投稿，涵盖当代艺术、数字媒体、空间实践等方向。具体截止日期与资助信息未在信息中明确。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call",
+    "publishing",
+    "digital_media"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "4bba44715205a59f",
+   "title": "LAST CALL・GlogauAIR´s ONLINE RESIDENCY PROGRAM (January – March 2027)",
+   "organization": "GlogauAIR",
+   "country": null,
+   "url": "https://rivet.es/calls/view/copy-of-open-callglogauairs-online-residency-program-january-march-2027",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "GlogauAIR 线上驻留项目最后征集，驻留期为2027年1月至3月。该项目面向艺术家开放线上驻留机会，具体资助、费用及申请截止日期信息未在标题中提供，需查阅官方页面确认。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "b4a39982e0a694de",
+   "title": "FULL FELLOWSHIP AWARD - Mudhouse Artist Residency 2027",
+   "organization": "Mudhouse Artist Residency",
+   "country": null,
+   "url": "https://rivet.es/calls/view/copy-of-early-acceptance-mudhouse-artist-residency-2027",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Mudhouse艺术家驻留2027年全额奖学金名额，面向艺术家开放申请。信息仅含标题，未提供截止日期、资助细节或申请要求，需查阅官方页面确认。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "2bfe88f688a1f57a",
+   "title": "Back to Basics - Thematic 1 month residency programs in Finland, Summer 2027",
+   "organization": null,
+   "country": "Finland",
+   "url": "https://rivet.es/calls/view/back-to-basics-thematic-1-month-residency-programs-in-finland-summer-2027",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "芬兰举办的“Back to Basics”主题一个月驻留项目，面向2027年夏季。信息仅含标题，未提供主办方、资助详情、申请截止日期或具体主题方向，需进一步核实。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "4127e00bebc029bf",
+   "title": "ROSTER GALLERY – OPEN CALL 2027 (DL 31.1.2027) 14.12.2026 Näyttelyhaut",
+   "organization": "ROSTER GALLERY",
+   "country": "Finland",
+   "url": "https://www.artists.fi/fi/roster-gallery-open-call-2027-dl-3112027",
+   "source": "artists",
+   "region": "overseas",
+   "deadline": "2027-01-31",
+   "summary": "芬兰 ROSTER GALLERY 发布 2027 年开放征集（展览申请），截止日期为 2027 年 1 月 31 日。面向艺术家征集展览提案，具体资助与费用安排未在信息中说明。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "4602e355a34b4a3e",
+   "title": "Yasmine Xu 2026 Special Prize",
+   "organization": null,
+   "country": null,
+   "url": "https://www.dezi.work/dezine/yasmine-xu-dezi-art-prize-winner",
+   "source": "dezi",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅提及“Yasmine Xu 2026 Special Prize”这一奖项名称，未提供主办机构、国家、截止日期、资助内容或申请条件等任何细节，无法判断其是否为真实的驻留、基金或征集机会，也无法评估与独立出版、媒体考古、数字人文等方向的匹配度。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "47345910f7dbb098",
+   "title": "All open calls",
+   "organization": null,
+   "country": null,
+   "url": "https://www.dezi.work/calls",
+   "source": "dezi",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅为“All open calls”，未提供任何具体主办机构、国家、截止日期或资助细节，无法判断其真实性及与独立出版、媒体考古、数字人文、开源硬件、空间实践、策展或研究方向的匹配度。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "228133afda86cd3c",
+   "title": "Introduction to the Exhibition Zanele Muholi – Hasselblad Award 2026",
+   "organization": null,
+   "country": null,
+   "url": "https://www.hasselbladfoundation.org/en/event/introduction-to-the-exhibition-zanele-muholi-hasselblad-award-2026-9/",
+   "source": "hasselbladfoundation",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息仅为展览介绍，介绍Zanele Muholi获2026年哈苏奖的展览，并非驻留、基金或征集机会，无申请信息、截止日期或资助说明。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "dd31614671c5ff86",
+   "title": "Artist-in-Residence Janine Arndt",
+   "organization": null,
+   "country": null,
+   "url": "https://neslist.is/artist-in-residence-janine-arndt/",
+   "source": "neslist",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅提及艺术家驻留项目名称“Artist-in-Residence Janine Arndt”，未提供主办机构、国家、截止日期、资助条件或项目内容等任何细节，无法判断其真实性、资助情况及与独立出版、媒体考古、数字人文等方向的匹配度。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "1325aeef86bcf4a1",
+   "title": "Artist-in-Residence Karalyn Shaw",
+   "organization": null,
+   "country": null,
+   "url": "https://neslist.is/artist-in-residence-karalyn-shaw/",
+   "source": "neslist",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅提及“Artist-in-Residence Karalyn Shaw”，未提供主办机构、国家、截止日期、资助内容或申请方式等细节，无法确认是否为真实开放的驻留机会，建议核实原始来源。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "59517e62e1dacdbc",
+   "title": "Apply Now: 2027 NYSCA/NYFA Artist Fellowship",
+   "organization": "New York Foundation for the Arts (NYFA) / New York State Council on the Arts (NYSCA)",
+   "country": "United States",
+   "url": "https://www.nyfa.org/event/apply-2027-nysca-nyfa-artist-fellowship/",
+   "source": "nyfa",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "2027年NYSCA/NYFA艺术家奖学金现已开放申请，面向纽约州艺术家，提供无限制用途的现金资助，支持艺术创作发展。具体截止日期与资助金额需查阅官方页面。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": true,
+    "accommodation": false,
+    "travel": false
+   },
+   "categories": [
+    "grant"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "f1f395532d37de16",
+   "title": "GVL / 2027 Greenville Open Call",
+   "organization": null,
+   "country": null,
+   "url": "https://www.tigerstrikesasteroid.com/gvl/2027-greenville-open-call",
+   "source": "tigerstrikesasteroid",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅给出“GVL / 2027 Greenville Open Call”标题，未提供主办机构、国家、截止日期、资助条件或申请要求等具体内容，无法确认其性质与适用方向。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "61817fe9ce00cb60",
+   "title": "The 2027 Critics Choice Awards Nominees Are Out! See Them All Here",
+   "organization": null,
+   "country": null,
+   "url": "https://www.vogue.com/article/2027-critics-choice-awards-nomination-list-2026-12-4#intcid=7f8ee7d5-e129-49da-bbc9-6da0ab3e2802",
+   "source": "vogue",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息为2027年评论家选择奖提名名单公布，属于娱乐新闻，并非艺术驻留、基金、征集或出版等创作机会，与独立出版、媒体考古、数字人文等方向无关。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-16",
    "ai_scored": true
   }
  ]

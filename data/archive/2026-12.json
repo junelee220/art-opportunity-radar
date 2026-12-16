@@ -583,5 +583,81 @@
   "priority": "MAYBE",
   "first_seen": "2026-11-06",
   "ai_scored": true
+ },
+ {
+  "id": "aaf482e3361a76a4",
+  "title": "[News] Sixi Museum: Sixi International Artist-In-Residence 2027 (China)",
+  "organization": "Sixi Museum",
+  "country": "China",
+  "url": "https://on-the-move.org/news/sixi-museum-sixi-international-artist-residence-2027-china",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-15",
+  "summary": "四禧美术馆面向国际艺术家征集2027年驻留申请，驻留地点为南京，时间为2027年3月至5月及9月至11月。主题包括移民历史的当代回响、跨媒介互文与介入。提供市中心公寓与郊区阁楼工作室，支持签证、往返机票、保险、住宿、材料费及人员协助，并协助对接本地艺术界，驻留结束可参与展览。面向全学科艺术家，需年满18岁，具备足够中英文沟通能力。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": null,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "research",
+   "spatial",
+   "digital_media"
+  ],
+  "relevance": 95,
+  "priority": "HIGH",
+  "first_seen": "2026-10-21",
+  "ai_scored": true
+ },
+ {
+  "id": "fc05953a985f172f",
+  "title": "[News] Villa Pérochon: Encounters of Young International Photography Residency and Exhibition 2027 (France)",
+  "organization": "Villa Pérochon",
+  "country": "France",
+  "url": "https://on-the-move.org/news/villa-perochon-encounters-young-international-photography-residency-and-exhibition-2027-france",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-15",
+  "summary": "法国尼奥尔的Villa Pérochon面向新兴国际摄影师征集2027年驻留与展览项目。驻留期为2027年3月26日至4月12日，由Simon Brodbeck与Lucie de Barbuat指导，成果将于2027年4月10日至5月31日在Bernard d'Agesci博物馆展出。提供往返旅费、材料、食宿及早餐晚餐，另含400欧元驻留补助与400欧元展览费，并可使用专业暗房与数字工作室。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "open_call"
+  ],
+  "relevance": 55,
+  "priority": "LOW",
+  "first_seen": "2026-11-01",
+  "ai_scored": true
+ },
+ {
+  "id": "7271004d8593b46d",
+  "title": "Carter Manny Award Nov 15, 2026",
+  "organization": null,
+  "country": null,
+  "url": "https://www.grahamfoundation.org/grant_programs/?mode=award",
+  "source": "grahamfoundation",
+  "region": "overseas",
+  "deadline": "2026-11-15",
+  "summary": "Carter Manny Award 是一项艺术奖项机会，截止日期为2026年11月15日。现有信息未提供主办机构、国家、资助详情或具体类别，无法确认其是否属于驻留、基金或征集类型。",
+  "funding": {
+   "fully_funded": null,
+   "stipend": null,
+   "accommodation": null,
+   "travel": null
+  },
+  "categories": [
+   "open_call"
+  ],
+  "relevance": 45,
+  "priority": "LOW",
+  "first_seen": "2026-11-01",
+  "ai_scored": true
  }
 ]
