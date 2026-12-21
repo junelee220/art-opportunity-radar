@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T13:53:15+00:00",
+ "updated_at": "2026-12-21T09:57:28+00:00",
  "items": [
   {
    "id": "31f1d497e98a1cbe",
@@ -4309,32 +4309,6 @@
    "ai_scored": true
   },
   {
-   "id": "b37cfcec2224bcc5",
-   "title": "[News] Montpellier 2028: Residency in Visual Arts and Music 2027 (France)",
-   "organization": "Montpellier 2028 – Terres de culture and Communauté de communes Vallée de l’Hérault",
-   "country": "France",
-   "url": "https://on-the-move.org/news/montpellier-2028-residency-visual-arts-and-music-2027-france",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-16",
-   "summary": "法国蒙彼利埃2028文化项目与埃罗河谷社区联合发起‘活着的山谷’艺术研究与创作驻留，地点在阿尼亚讷前修道院及埃罗河谷，2027年1月至4月间进行为期八周（可不连续）。面向视觉艺术与音乐/声音创作双人组合或两个互补研究项目，通过居民访谈、故事与声音采集、工作坊等，创作关于山谷的敏感肖像，可涉及景观、村落、遗产与档案。无年龄和地域限制，每位艺术家获6000欧元资助（含报酬、日常补贴与往返差旅），提供住",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency",
-    "research",
-    "spatial"
-   ],
-   "relevance": 85,
-   "priority": "HIGH",
-   "first_seen": "2026-11-06",
-   "ai_scored": true
-  },
-  {
    "id": "704ac6ac2e86cfe3",
    "title": "[News] European Hybrid Intelligence Network: Dirtly Lab Residencies 2027 (Belgium, Croatia, Germany, Serbia, Slovenia, Spain)",
    "organization": "European Hybrid Intelligence Network (EHIN)",
@@ -5291,31 +5265,6 @@
    ],
    "relevance": 55,
    "priority": "LOW",
-   "first_seen": "2026-11-16",
-   "ai_scored": true
-  },
-  {
-   "id": "2627cb49d640e75e",
-   "title": "[News] Royal Drawing School: Don Bachardy Fellowship 2027 (UK)",
-   "organization": "Royal Drawing School",
-   "country": "UK",
-   "url": "https://on-the-move.org/news/royal-drawing-school-don-bachardy-fellowship-2027-uk",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-19",
-   "summary": "皇家绘画学校设立 Don Bachardy 奖学金，面向英国以外、具硕士学历的艺术家，2027年4月26日至7月3日夏季学期驻留十周，每周三天与研究生项目学生共同写生。要求申请者作品体现观察性素描实践，旨在支持新兴艺术家以素描为根基。提供7500美元津贴用于旅费与住宿。",
-   "funding": {
-    "fully_funded": false,
-    "stipend": true,
-    "accommodation": false,
-    "travel": true
-   },
-   "categories": [
-    "residency",
-    "grant"
-   ],
-   "relevance": 75,
-   "priority": "MAYBE",
    "first_seen": "2026-11-16",
    "ai_scored": true
   },
@@ -8722,6 +8671,491 @@
    "relevance": 0,
    "priority": "LOW",
    "first_seen": "2026-12-16",
+   "ai_scored": true
+  },
+  {
+   "id": "c7f714ed972f64ad",
+   "title": "[News] British Council/Villa Karo: Design for Climate 2027 Residency for UK and West African-based Designers (Benin)",
+   "organization": "British Council / Villa Karo",
+   "country": "Benin",
+   "url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-04",
+   "summary": "英国文化协会与芬兰西非研究所Villa Karo邀请两位设计师（一位驻英国，一位驻西非尼日利亚或加纳）于2027年8月16日至10月10日在贝宁大波波进行为期八周的驻留，探索设计如何推动气候相关对话与解决方案，通过制作实践交流材料文化与应对环境挑战的方法。驻留免费，提供往返贝宁旅费及1000英镑津贴。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 60,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "8c7e4c29dd22e56d",
+   "title": "[News] Invisible Cartographies: 2027 Residency on Neurodivergence and the Sensory Experience of Space (Serbia)",
+   "organization": "Invisible Cartographies (EU-funded project)",
+   "country": "Serbia",
+   "url": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-02-01",
+   "summary": "欧盟资助项目 Invisible Cartographies 招募艺术家参加2027年3月15日至4月23日在贝尔格莱德泽蒙举办的六周驻留，主题为神经多样性与空间感官体验、无障碍性。艺术家与学校师生共同创作，并参观两座博物馆。提供1200欧元艺术家费、住宿、最高500欧元旅费报销及300欧元材料费。媒介不限，接受文字、音频、视频申请。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency",
+    "research",
+    "spatial"
+   ],
+   "relevance": 85,
+   "priority": "HIGH",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "cd0b5ac7dafb3802",
+   "title": "Call for applications: Japanese Artists Abroad―Support Program for International Biennales",
+   "organization": null,
+   "country": "Japan",
+   "url": "https://www.e-flux.com/announcements/6788913/call-for-applications-japanese-artists-abroad-support-program-for-international-biennales",
+   "source": "e-flux",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "面向旅居海外的日本艺术家，支持其参加国际双年展的资助项目征集。具体资助额度、申请资格与截止日期未在信息中说明，需查阅主办方官方公告。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "grant",
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "4c8d5c7d5859dea4",
+   "title": "Roxana Marcoci receives the 2026 Bega Art Prize ",
+   "organization": null,
+   "country": null,
+   "url": "https://www.e-flux.com/announcements/6788946/roxana-marcoci-receives-the-2026-bega-art-prize",
+   "source": "e-flux",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息仅为Roxana Marcoci获得2026年Bega艺术奖的获奖公告，并非面向艺术家的驻留、基金或征集机会，无申请渠道、资助内容或截止日期。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "aefd4c8994d88642",
+   "title": "Winners of 2027 New York Open Call",
+   "organization": null,
+   "country": "United States",
+   "url": "https://www.e-flux.com/announcements/6785523/winners-of-2027-new-york-open-call",
+   "source": "e-flux",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息仅提及2027年纽约公开征集（New York Open Call）的获奖者，未提供主办机构、申请条件、资助内容或截止日期等具体细节，无法判断其是否为可申请的驻留、基金或征集机会。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "be80eefc814ef84b",
+   "title": "The Vanguard: inaugural awardees",
+   "organization": null,
+   "country": null,
+   "url": "https://www.e-flux.com/announcements/6788886/the-vanguard-inaugural-awardees",
+   "source": "e-flux",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅为“The Vanguard: inaugural awardees”，即某项目首届获奖者名单，未提供主办机构、国家、截止日期、资助内容或申请方式等细节，无法确认是否为可申请的驻留、基金或征集机会。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "a7804d6f64c789f3",
+   "title": "Cassis AIR Open Call — One-Week Residency, 8–15 March 2027",
+   "organization": "Cassis AIR",
+   "country": null,
+   "url": "https://rivet.es/calls/view/cassis-air-open-call-one-week-residency-8-15-march-2027",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Cassis AIR 发布开放征集，提供为期一周的驻留机会，时间为2027年3月8日至15日。信息未说明资助情况、申请截止日期及主办国，需进一步查阅官方公告确认细节。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency",
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "de089a5ebc768c8e",
+   "title": "Good Hart Artist Residency – Open Call for Residencies in 2027 and Early 2028",
+   "organization": "Good Hart Artist Residency",
+   "country": null,
+   "url": "https://rivet.es/calls/view/good-hart-artist-residency-open-call-for-residencies-in-2027-and-early-2028",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Good Hart Artist Residency 开放征集2027年及2028年初的驻留申请，面向艺术家提供创作驻留机会。具体资助内容、申请截止日期及国际艺术家资格未在信息中说明。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency",
+    "open_call"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "848a59de4dd56c86",
+   "title": "Anderson Center at Tower View 2027 Early Career Artist Residency Program",
+   "organization": "Anderson Center at Tower View",
+   "country": "United States",
+   "url": "https://rivet.es/calls/view/copy-of-anderson-center-at-tower-view-2026-early-career-artist-residency-program",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Anderson Center at Tower View 面向早期职业艺术家开放2027年驻留项目申请，提供创作时间与空间支持，适合视觉艺术、写作、音乐等多领域创作者。具体资助细节与截止日期需查阅官方页面确认。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": true,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "1d472525b2f5b3cd",
+   "title": "Alumna De New Media Art Selecionada Para Residencia Artistica Dedicada Jovens Artistas De Arte 32051",
+   "organization": null,
+   "country": null,
+   "url": "https://artes.porto.ucp.pt/noticias/alumna-de-new-media-art-selecionada-para-residencia-artistica-dedicada-jovens-artistas-de-arte-32051",
+   "source": "artes",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息为葡萄牙语标题，意为“新媒体艺术校友入选面向青年艺术家的艺术驻留项目”，属于新闻报道而非可申请的机会公告。未提供主办机构、国家、截止日期、资助详情或申请方式，无法作为有效艺术机会使用。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "ca59f77a0cebaf55",
+   "title": "Alumna Da Ea Realiza Residencia Artistica Em Nova Iorque 32041",
+   "organization": null,
+   "country": "美国",
+   "url": "https://artes.porto.ucp.pt/noticias/alumna-da-ea-realiza-residencia-artistica-em-nova-iorque-32041",
+   "source": "artes",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息标题为葡萄牙语，意为某校友在纽约进行艺术驻留，但正文仅有编号32041，缺少主办机构、申请条件、资助内容和截止日期等关键细节，无法确认是否为公开征集的艺术机会。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "e4cfce85ab485199",
+   "title": "Open Call STUDIO BLUE ROOM ensimmäiseen ryh­mänäyt­te­lyyn (DL 23.12.) 17.12.2026 Näyttelyhaut",
+   "organization": "STUDIO BLUE ROOM",
+   "country": "Finland",
+   "url": "https://www.artists.fi/fi/open-call-studio-blue-room-ensimmaiseen-ryhmanayttelyyn-dl-2312",
+   "source": "artists",
+   "region": "overseas",
+   "deadline": "2026-12-23",
+   "summary": "芬兰 STUDIO BLUE ROOM 面向艺术家征集首次群展作品，截止日期为2026年12月23日。该机会为展览征集，未提及资助、驻留或国际艺术家资格等具体条件，需进一步核实详细信息。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "dd8b8ff528e1e733",
+   "title": "When Europe grants the young little hope",
+   "organization": null,
+   "country": null,
+   "url": "https://www.chinadaily.com.cn/a/202612/20/WS6b26d452e4b03ebf851a359f.html",
+   "source": "chinadaily",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息仅为一句模糊表述“When Europe grants the young little hope”，未提供任何具体机构、项目、资助内容、申请条件或截止日期，无法识别为真实的驻留、基金或征集机会。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "grant"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "e214a6463a2b1261",
+   "title": "Qinzhou oysters prized as pearl of seafood industry",
+   "organization": null,
+   "country": "China",
+   "url": "https://www.chinadaily.com.cn/a/202612/19/WS6b25e993e4b03ebf851a34e3.html",
+   "source": "chinadaily",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息介绍钦州牡蛎作为海鲜产业明珠的产业报道，未包含任何艺术驻留、基金、征集或出版机会，也无申请方式与截止日期，与艺术创作无关。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "1a7d900614596a13",
+   "title": "On-site Residency・LAST-MINUTE STUDIO SPOT! 🚨",
+   "organization": null,
+   "country": null,
+   "url": "https://glogauair.net/residency/on-site",
+   "source": "glogauair",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "仅有一条简短的现场驻留招募信息，称有临时工作室名额，未提供主办机构、地点、截止日期、资助情况或申请方式等任何细节，无法核实其真实性。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "7999e199ce0d471d",
+   "title": "South Arts Southern Prize & State Fellowships Exhibition Open Gallery Hours",
+   "organization": "South Arts",
+   "country": "United States",
+   "url": "https://www.hambidge.org/events/south-arts-southern-prize-amp-state-fellowships-opening-reception-5gz4y",
+   "source": "hambidge",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "South Arts 南方奖与州奖学金展览的开放画廊时间信息，属于展览参观安排，并非艺术家申请或资助机会。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "grant"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "ee7715d1f401fede",
+   "title": "National Book Critics Circle Awards 2",
+   "organization": "National Book Critics Circle",
+   "country": "United States",
+   "url": "https://ideasimagination.columbia.edu/news/national-book-critics-circle-awards-2/",
+   "source": "ideasimagination",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "美国国家书评人协会奖（National Book Critics Circle Awards）年度图书奖项，涵盖小说、非虚构、传记、自传、评论、诗歌及自传体作品等类别，面向在美国出版的图书，由书评人评审。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": false,
+    "accommodation": false,
+    "travel": false
+   },
+   "categories": [
+    "publishing"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "49c650aef5efe915",
+   "title": "Blog Prize-Winning Cookie Recipes from U.S. Newspaper Cookbooks",
+   "organization": null,
+   "country": "United States",
+   "url": "https://blogs.loc.gov/inside_adams/2026/12/newspapercookbooks/",
+   "source": "loc",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "该信息标题为“Blog Prize-Winning Cookie Recipes from U.S. Newspaper Cookbooks”，内容似乎是关于美国报纸食谱书中获奖曲奇配方的博客文章，并非艺术驻留、基金或征集机会。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 0,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "63fa31531dd34be6",
+   "title": "Apply Now: Rauschenberg Medical Emergency Grants Cycle 40",
+   "organization": "Rauschenberg Foundation",
+   "country": "United States",
+   "url": "https://www.nyfa.org/event/apply-now-rauschenberg-medical-emergency-grants-cycle-40/",
+   "source": "nyfa",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Rauschenberg Medical Emergency Grants 第40轮申请开放，面向因突发医疗紧急情况而面临经济困难的艺术家提供资助。该资助旨在帮助艺术家应对紧急医疗支出，缓解财务压力。具体截止日期与申请资格需查阅官方页面。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": false,
+    "accommodation": false,
+    "travel": false
+   },
+   "categories": [
+    "grant"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "091648a598109b86",
+   "title": "2027 New York Open Call",
+   "organization": null,
+   "country": "United States",
+   "url": "https://www.tigerstrikesasteroid.com/ny/2027-new-york-open-call",
+   "source": "tigerstrikesasteroid",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "纽约2027年公开征集，面向艺术家与创作者开放申请。信息未提供主办机构、资助详情及截止日期，需进一步核实具体项目内容与申请要求。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-21",
    "ai_scored": true
   }
  ]

@@ -659,5 +659,56 @@
   "priority": "LOW",
   "first_seen": "2026-11-01",
   "ai_scored": true
+ },
+ {
+  "id": "b37cfcec2224bcc5",
+  "title": "[News] Montpellier 2028: Residency in Visual Arts and Music 2027 (France)",
+  "organization": "Montpellier 2028 – Terres de culture and Communauté de communes Vallée de l’Hérault",
+  "country": "France",
+  "url": "https://on-the-move.org/news/montpellier-2028-residency-visual-arts-and-music-2027-france",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-16",
+  "summary": "法国蒙彼利埃2028文化项目与埃罗河谷社区联合发起‘活着的山谷’艺术研究与创作驻留，地点在阿尼亚讷前修道院及埃罗河谷，2027年1月至4月间进行为期八周（可不连续）。面向视觉艺术与音乐/声音创作双人组合或两个互补研究项目，通过居民访谈、故事与声音采集、工作坊等，创作关于山谷的敏感肖像，可涉及景观、村落、遗产与档案。无年龄和地域限制，每位艺术家获6000欧元资助（含报酬、日常补贴与往返差旅），提供住",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "research",
+   "spatial"
+  ],
+  "relevance": 85,
+  "priority": "HIGH",
+  "first_seen": "2026-11-06",
+  "ai_scored": true
+ },
+ {
+  "id": "2627cb49d640e75e",
+  "title": "[News] Royal Drawing School: Don Bachardy Fellowship 2027 (UK)",
+  "organization": "Royal Drawing School",
+  "country": "UK",
+  "url": "https://on-the-move.org/news/royal-drawing-school-don-bachardy-fellowship-2027-uk",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-19",
+  "summary": "皇家绘画学校设立 Don Bachardy 奖学金，面向英国以外、具硕士学历的艺术家，2027年4月26日至7月3日夏季学期驻留十周，每周三天与研究生项目学生共同写生。要求申请者作品体现观察性素描实践，旨在支持新兴艺术家以素描为根基。提供7500美元津贴用于旅费与住宿。",
+  "funding": {
+   "fully_funded": false,
+   "stipend": true,
+   "accommodation": false,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "grant"
+  ],
+  "relevance": 75,
+  "priority": "MAYBE",
+  "first_seen": "2026-11-16",
+  "ai_scored": true
  }
 ]
