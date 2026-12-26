@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T09:57:28+00:00",
+ "updated_at": "2026-12-26T09:18:07+00:00",
  "items": [
   {
    "id": "31f1d497e98a1cbe",
@@ -1040,32 +1040,6 @@
    "relevance": 40,
    "priority": "LOW",
    "first_seen": "2026-09-21",
-   "ai_scored": true
-  },
-  {
-   "id": "e1df9419328b0a48",
-   "title": "[News] Busan Metropolitan City: Land and Ecological Art (South Korea)",
-   "organization": "Busan Metropolitan City",
-   "country": "South Korea",
-   "url": "https://on-the-move.org/news/busan-metropolitan-city-land-and-ecological-art-south-korea",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-22",
-   "summary": "釜山广域市面向全球征集乙淑岛（洛东江河口的河口岛屿）场域回应型大地与生态艺术作品。乙淑岛是东亚-澳大利西亚候鸟迁飞路线的重要中转站，曾因农业、填埋和城市开发而改变，后恢复为湿地与候鸟栖息地。征集要求作品回应其生态、景观与历史，尽量减少生态干扰并体现环境责任。作品于2027年5月至6月完成并向公众开放，候鸟高峰期（11月至次年2月）禁止现场施工。艺术家、景观建筑、建筑、设计等专业人士及跨学科团队均可",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": true,
-    "travel": null
-   },
-   "categories": [
-    "open_call",
-    "spatial",
-    "research"
-   ],
-   "relevance": 75,
-   "priority": "MAYBE",
-   "first_seen": "2026-09-26",
    "ai_scored": true
   },
   {
@@ -3068,31 +3042,6 @@
    "ai_scored": true
   },
   {
-   "id": "bb7c5b063e305084",
-   "title": "[News] François Schneider Foundation: Talents Contemporains Competition on ‘Water’ (France)",
-   "organization": "Fondation François Schneider",
-   "country": "France",
-   "url": "https://on-the-move.org/news/francois-schneider-foundation-talents-contemporains-competition-water-france",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-22",
-   "summary": "法国弗朗索瓦·施耐德基金会第16届“当代人才”竞赛以“水”为主题，面向全球任何国籍的成年艺术家征集绘画、雕塑、装置、摄影、影像等视觉艺术作品。获奖者每人获15000欧元作品收藏费（摄影/影像多版作品为8000欧元），并参加2028年冬季在Wattwiller艺术中心的群展，获双语画册、视频肖像及参展差旅住宿全额支持。雕塑/装置类可提交制作方案，制作预算最高5万欧元。",
-   "funding": {
-    "fully_funded": false,
-    "stipend": true,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "open_call",
-    "spatial"
-   ],
-   "relevance": 75,
-   "priority": "MAYBE",
-   "first_seen": "2026-10-26",
-   "ai_scored": true
-  },
-  {
    "id": "a6f82f1091566aaa",
    "title": "CASSIS ARTIST RESIDENCY: last-minute opportunity 2026: autumn-winter",
    "organization": "CASSIS ARTIST RESIDENCY",
@@ -3528,32 +3477,6 @@
    ],
    "relevance": 75,
    "priority": "MAYBE",
-   "first_seen": "2026-11-01",
-   "ai_scored": true
-  },
-  {
-   "id": "1435d8df99b665aa",
-   "title": "[News] MON-ART: Nicosia Monastery of Arts Residency 2027 in Art, Sustainability and Community (Cyprus)",
-   "organization": "Visual Voices",
-   "country": "Cyprus",
-   "url": "https://on-the-move.org/news/mon-art-nicosia-monastery-arts-residency-2027-art-sustainability-and-community-cyprus",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-23",
-   "summary": "Visual Voices 征集塞浦路斯尼科西亚艺术修道院驻留项目（2027年2月至7月，为期6个月，选2位艺术家），面向在艺术、可持续性与社区生活交叉领域创作的艺术家，提供在地实验、社区参与和公开展示机会，聚焦后冲突语境下的城市再生。项目由欧盟Creative Europe共同资助，含6000欧元艺术家费、共享住宿、1400欧元制作费及600-1000欧元差旅。",
-   "funding": {
-    "fully_funded": true,
-    "stipend": true,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "residency",
-    "spatial",
-    "research"
-   ],
-   "relevance": 85,
-   "priority": "HIGH",
    "first_seen": "2026-11-01",
    "ai_scored": true
   },
@@ -5192,31 +5115,6 @@
    ],
    "relevance": 75,
    "priority": "MAYBE",
-   "first_seen": "2026-11-16",
-   "ai_scored": true
-  },
-  {
-   "id": "72fd30f363b4e6ec",
-   "title": "[News] Grafenegg Festival: Ink Still Wet Composer Conductor Workshops 2027 (USA, Austria)",
-   "organization": "Grafenegg Festival",
-   "country": "Austria",
-   "url": "https://on-the-move.org/news/grafenegg-festival-ink-still-wet-composer-conductor-workshops-2027-usa-austria",
-   "source": "on-the-move",
-   "region": "overseas",
-   "deadline": "2026-11-25",
-   "summary": "Grafenegg音乐节面向全球作曲家及作曲学生征集2027年Ink Still Wet作曲-指挥工作坊申请，由驻节作曲家Steve Reich指导，David Robertson任指挥教练，Tonkünstler乐团参与。入选者需提交5至7分钟未发表新作，分纽约（2027年4月）与奥地利Grafenegg（2027年8月）两阶段，最终亲自指挥作品世界首演。全额资助含住宿、国际旅费、当地交通与餐食",
-   "funding": {
-    "fully_funded": true,
-    "stipend": null,
-    "accommodation": true,
-    "travel": true
-   },
-   "categories": [
-    "open_call",
-    "residency"
-   ],
-   "relevance": 55,
-   "priority": "LOW",
    "first_seen": "2026-11-16",
    "ai_scored": true
   },
@@ -9156,6 +9054,276 @@
    "relevance": 45,
    "priority": "LOW",
    "first_seen": "2026-12-21",
+   "ai_scored": true
+  },
+  {
+   "id": "9d9a69da7a926443",
+   "title": "[News] 421: Residency for Artists in West Asia, North Africa and South Asia 2027 (UAE)",
+   "organization": "421 Arts Campus (MiZa)",
+   "country": "UAE",
+   "url": "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-03",
+   "summary": "421艺术园区2027年驻留项目，面向西亚、北非和南亚地区的创作者，提供私人工作室、差旅住宿安排、津贴及制作预算，分两期各五个月，每期三名入选者，优先工作室实践，需年满21岁且非在读学位。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 75,
+   "priority": "MAYBE",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "ad1d587bbf01b81b",
+   "title": "[News] MECAM: Residential Fellowships for Postdoctoral and Advanced Scholars (Tunisia)",
+   "organization": "Merian Centre for Advanced Studies in the Maghreb (MECAM)",
+   "country": "Tunisia",
+   "url": "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-18",
+   "summary": "MECAM（突尼斯大学）面向全球人文社科博士后及资深学者提供8个驻留研究奖学金，时间为2027年9月至2028年4月。主题为“想象未来：应对差距”，涵盖美学与文化实践、不平等与流动、记忆与正义、资源与可持续性、身份与信仰五个跨学科研究领域。申请者需能用英语、法语、阿拉伯语中至少两种语言交流。提供津贴、差旅费、搬迁费及住宿补贴。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency",
+    "research"
+   ],
+   "relevance": 75,
+   "priority": "MAYBE",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "b485fea9cae70123",
+   "title": "[News] Gnration/Teatro das Figuras: Performance Work in Media Art Residency and Presentation 2027 (Portugal)",
+   "organization": "gnration / Teatro das Figuras",
+   "country": "Portugal",
+   "url": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2026-12-29",
+   "summary": "葡萄牙gnration与Teatro das Figuras联合发起Binary公开征集，支持媒体艺术领域新表演作品的创作、制作与公开展示。面向创作并公开展示过1至4件作品的个人艺术家或新兴团体。入选项目获1万欧元资助，含驻留（2027年5-6月）、技术驻留及两场公开演出，涵盖费用、差旅、住宿、餐饮等。作品需探索声音、光、动态影像、数字技术或计算艺术的交叉，以表演或混合形式呈现。",
+   "funding": {
+    "fully_funded": true,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency",
+    "open_call",
+    "digital_media"
+   ],
+   "relevance": 85,
+   "priority": "HIGH",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "db7e5944d5331d83",
+   "title": "[News] Kucku Residence 2027 on ‘Kucku Sapiens’ (Finland)",
+   "organization": "Kucku Residence",
+   "country": "Finland",
+   "url": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
+   "source": "on-the-move",
+   "region": "overseas",
+   "deadline": "2027-01-11",
+   "summary": "芬兰Loviisa的Kucku Residence 2027–2028开放征集，面向国内外各艺术门类艺术家，驻留1–3个月，主题为“Kucku Sapiens”，鼓励跨学科碰撞、手工/身体创作及与当地社区合作，部分作品可进入2028年Kucku双年展。提供每月800欧元艺术家费、200欧元材料费、最高400欧元/人旅费及住宿。",
+   "funding": {
+    "fully_funded": false,
+    "stipend": true,
+    "accommodation": true,
+    "travel": true
+   },
+   "categories": [
+    "residency",
+    "open_call"
+   ],
+   "relevance": 75,
+   "priority": "MAYBE",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "55c55284f60f2335",
+   "title": "Ma's House Artist Residency 2027 Open Call",
+   "organization": "Ma's House",
+   "country": null,
+   "url": "https://rivet.es/calls/view/ma-s-house-artist-residency-2027-open-call",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Ma's House 2027年艺术家驻留开放征集，面向艺术家提供驻留创作机会。信息仅含标题，未提供截止日期、资助详情或申请要求，需查阅官方页面确认具体条件。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency",
+    "open_call"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "9338701f9cea7385",
+   "title": "2027 Anderson Center at Tower View Artist Residency Program",
+   "organization": "Anderson Center at Tower View",
+   "country": "United States",
+   "url": "https://rivet.es/calls/view/copy-of-2026-anderson-center-at-tower-view-artist-residency-program",
+   "source": "rivet",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Anderson Center at Tower View 位于美国明尼苏达州，提供艺术家驻留项目，面向视觉艺术、写作、音乐、表演等领域的创作者。2027年度驻留申请信息尚未公布具体截止日期，通常需通过官网提交申请材料。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": true,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 55,
+   "priority": "LOW",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "d4a68371fc9b4abd",
+   "title": "Neljä Lab Open call 2027 (DL 30.1.) 23.12.2026 Näyttelyhaut",
+   "organization": "Neljä Lab",
+   "country": "Finland",
+   "url": "https://www.artists.fi/fi/nelja-lab-open-call-2027-dl-301",
+   "source": "artists",
+   "region": "overseas",
+   "deadline": "2027-01-30",
+   "summary": "Neljä Lab 发布 2027 年开放征集（截止 2027 年 1 月 30 日），面向艺术家征集展览/项目提案，信息以芬兰语发布（Näyttelyhaut 意为展览征集）。具体资助与驻留条件未在标题中说明，需查阅官方公告确认。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call",
+    "residency"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "2407d135a171a086",
+   "title": "Two open calls at the Blue Verve (DL 29.12. & 11.1.) 23.12.2026 Näyttelyhaut",
+   "organization": "Blue Verve",
+   "country": "Finland",
+   "url": "https://www.artists.fi/fi/two-open-calls-blue-verve-dl-2912-111",
+   "source": "artists",
+   "region": "overseas",
+   "deadline": "2026-12-29",
+   "summary": "Blue Verve 发布两个公开征集（截止日期分别为 2026-12-29 和 2027-01-11），面向艺术家征集展览项目。信息为芬兰语，具体资助与驻留条件未在标题中说明，需查阅官方公告确认。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "a8ba01054eb99d09",
+   "title": "Open Call Kunstnernes Paaskeudstilling 27",
+   "organization": "Kunstnernes Paaskeudstilling",
+   "country": "Norway",
+   "url": "https://bkf.dk/open-call-kunstnernes-paaskeudstilling-27/",
+   "source": "bkf",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Kunstnernes Paaskeudstilling（艺术家复活节展览）发布公开征集，面向艺术家征集参展作品。该展览是挪威历史悠久的年度艺术展，通常在复活节期间举办。信息未提供具体截止日期、资助细节或国际申请资格说明。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "open_call"
+   ],
+   "relevance": 45,
+   "priority": "LOW",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "ae4a860aec56a9c8",
+   "title": "Artist-in-Residence Kristi Biezaite",
+   "organization": null,
+   "country": null,
+   "url": "https://neslist.is/artist-in-residence-kristi-biezaite/",
+   "source": "neslist",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "信息仅提及艺术家驻留项目名称“Artist-in-Residence Kristi Biezaite”，未提供主办机构、国家、截止日期、资助内容或申请方式等具体细节，无法确认其真实性及是否面向国际艺术家开放。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "residency"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-26",
+   "ai_scored": true
+  },
+  {
+   "id": "b1b5bea43c4c075c",
+   "title": "Tomorrowland Projects Foundation Announces Artists Composers And Writers Mendi And Keith Obadike As 2026 Award Recipients",
+   "organization": "Tomorrowland Projects Foundation",
+   "country": null,
+   "url": "https://www.nyfa.org/news/tomorrowland-projects-foundation-announces-artists-composers-and-writers-mendi-and-keith-obadike-as-2026-award-recipients/",
+   "source": "nyfa",
+   "region": "overseas",
+   "deadline": null,
+   "summary": "Tomorrowland Projects Foundation 宣布 Mendi 与 Keith Obadike 为 2026 年度获奖者，表彰其在艺术、作曲与写作领域的创作。该信息为获奖公告，非开放申请机会，无截止日期或资助细节。",
+   "funding": {
+    "fully_funded": null,
+    "stipend": null,
+    "accommodation": null,
+    "travel": null
+   },
+   "categories": [
+    "grant"
+   ],
+   "relevance": 40,
+   "priority": "LOW",
+   "first_seen": "2026-12-26",
    "ai_scored": true
   }
  ]

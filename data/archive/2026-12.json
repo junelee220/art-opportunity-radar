@@ -710,5 +710,107 @@
   "priority": "MAYBE",
   "first_seen": "2026-11-16",
   "ai_scored": true
+ },
+ {
+  "id": "e1df9419328b0a48",
+  "title": "[News] Busan Metropolitan City: Land and Ecological Art (South Korea)",
+  "organization": "Busan Metropolitan City",
+  "country": "South Korea",
+  "url": "https://on-the-move.org/news/busan-metropolitan-city-land-and-ecological-art-south-korea",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-22",
+  "summary": "釜山广域市面向全球征集乙淑岛（洛东江河口的河口岛屿）场域回应型大地与生态艺术作品。乙淑岛是东亚-澳大利西亚候鸟迁飞路线的重要中转站，曾因农业、填埋和城市开发而改变，后恢复为湿地与候鸟栖息地。征集要求作品回应其生态、景观与历史，尽量减少生态干扰并体现环境责任。作品于2027年5月至6月完成并向公众开放，候鸟高峰期（11月至次年2月）禁止现场施工。艺术家、景观建筑、建筑、设计等专业人士及跨学科团队均可",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": null
+  },
+  "categories": [
+   "open_call",
+   "spatial",
+   "research"
+  ],
+  "relevance": 75,
+  "priority": "MAYBE",
+  "first_seen": "2026-09-26",
+  "ai_scored": true
+ },
+ {
+  "id": "bb7c5b063e305084",
+  "title": "[News] François Schneider Foundation: Talents Contemporains Competition on ‘Water’ (France)",
+  "organization": "Fondation François Schneider",
+  "country": "France",
+  "url": "https://on-the-move.org/news/francois-schneider-foundation-talents-contemporains-competition-water-france",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-22",
+  "summary": "法国弗朗索瓦·施耐德基金会第16届“当代人才”竞赛以“水”为主题，面向全球任何国籍的成年艺术家征集绘画、雕塑、装置、摄影、影像等视觉艺术作品。获奖者每人获15000欧元作品收藏费（摄影/影像多版作品为8000欧元），并参加2028年冬季在Wattwiller艺术中心的群展，获双语画册、视频肖像及参展差旅住宿全额支持。雕塑/装置类可提交制作方案，制作预算最高5万欧元。",
+  "funding": {
+   "fully_funded": false,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "open_call",
+   "spatial"
+  ],
+  "relevance": 75,
+  "priority": "MAYBE",
+  "first_seen": "2026-10-26",
+  "ai_scored": true
+ },
+ {
+  "id": "1435d8df99b665aa",
+  "title": "[News] MON-ART: Nicosia Monastery of Arts Residency 2027 in Art, Sustainability and Community (Cyprus)",
+  "organization": "Visual Voices",
+  "country": "Cyprus",
+  "url": "https://on-the-move.org/news/mon-art-nicosia-monastery-arts-residency-2027-art-sustainability-and-community-cyprus",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-23",
+  "summary": "Visual Voices 征集塞浦路斯尼科西亚艺术修道院驻留项目（2027年2月至7月，为期6个月，选2位艺术家），面向在艺术、可持续性与社区生活交叉领域创作的艺术家，提供在地实验、社区参与和公开展示机会，聚焦后冲突语境下的城市再生。项目由欧盟Creative Europe共同资助，含6000欧元艺术家费、共享住宿、1400欧元制作费及600-1000欧元差旅。",
+  "funding": {
+   "fully_funded": true,
+   "stipend": true,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "residency",
+   "spatial",
+   "research"
+  ],
+  "relevance": 85,
+  "priority": "HIGH",
+  "first_seen": "2026-11-01",
+  "ai_scored": true
+ },
+ {
+  "id": "72fd30f363b4e6ec",
+  "title": "[News] Grafenegg Festival: Ink Still Wet Composer Conductor Workshops 2027 (USA, Austria)",
+  "organization": "Grafenegg Festival",
+  "country": "Austria",
+  "url": "https://on-the-move.org/news/grafenegg-festival-ink-still-wet-composer-conductor-workshops-2027-usa-austria",
+  "source": "on-the-move",
+  "region": "overseas",
+  "deadline": "2026-11-25",
+  "summary": "Grafenegg音乐节面向全球作曲家及作曲学生征集2027年Ink Still Wet作曲-指挥工作坊申请，由驻节作曲家Steve Reich指导，David Robertson任指挥教练，Tonkünstler乐团参与。入选者需提交5至7分钟未发表新作，分纽约（2027年4月）与奥地利Grafenegg（2027年8月）两阶段，最终亲自指挥作品世界首演。全额资助含住宿、国际旅费、当地交通与餐食",
+  "funding": {
+   "fully_funded": true,
+   "stipend": null,
+   "accommodation": true,
+   "travel": true
+  },
+  "categories": [
+   "open_call",
+   "residency"
+  ],
+  "relevance": 55,
+  "priority": "LOW",
+  "first_seen": "2026-11-16",
+  "ai_scored": true
  }
 ]
